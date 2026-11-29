@@ -190,7 +190,7 @@
     function shopLabel(href) {
         var h = '';
         try { h = new URL(href, location.href).hostname.replace(/^www\./, ''); } catch (e) { h = ''; }
-        var shops = [[/(^|\.)(amzn\.to|link\.amazon|amazon\.[a-z.]+)$/, Date.now() < Date.UTC(2026, 11, 1, 8) ? 'Black Friday Deal on Amazon' : 'View on Amazon'], [/sweetwater\.com$/, 'View at Sweetwater'], [/guitarcenter\.com$/, 'View at Guitar Center'], [/yamaha\.com$/, 'View at Yamaha'], [/kawai/, 'View at Kawai'], [/roland\.com$/, 'View at Roland'], [/casio/, 'View at Casio']];
+        var shops = [[/(^|\.)(amzn\.to|link\.amazon|amazon\.[a-z.]+)$/, Date.now() < Date.UTC(2026, 10, 29, 8) ? 'Black Friday Deal on Amazon' : Date.now() < Date.UTC(2026, 11, 1, 8) ? 'Cyber Monday Deal on Amazon' : 'View on Amazon'], [/sweetwater\.com$/, 'View at Sweetwater'], [/guitarcenter\.com$/, 'View at Guitar Center'], [/yamaha\.com$/, 'View at Yamaha'], [/kawai/, 'View at Kawai'], [/roland\.com$/, 'View at Roland'], [/casio/, 'View at Casio']];
         for (var i = 0; i < shops.length; i++) if (shops[i][0].test(h)) return shops[i][1];
         return 'See the deal';
     }

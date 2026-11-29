@@ -55,7 +55,7 @@ open('article.html','w').write(s)
 qs=re.findall(r'<h3>(.*?)</h3>\s*<p>(.*?)</p>',s.split('id="faq"')[1].split('<script>')[0],flags=re.S)
 st=lambda t:H.unescape(re.sub(r'<[^>]+>','',t)).strip()
 order=[p for g,*_ in G for p in sorted([p for p in allp if p['group']==g],key=lambda x:-x['off'])]
-il={"@context":"https://schema.org","@type":"ItemList","name":"Black Friday piano deals 2026","numberOfItems":len(order),"itemListElement":[{"@type":"ListItem","position":i+1,"name":p['name'],"url":U+'#'+p['id']} for i,p in enumerate(order)]}
+il={"@context":"https://schema.org","@type":"ItemList","name":"Cyber Monday piano deals 2026","numberOfItems":len(order),"itemListElement":[{"@type":"ListItem","position":i+1,"name":p['name'],"url":U+'#'+p['id']} for i,p in enumerate(order)]}
 faq={"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":st(q),"acceptedAnswer":{"@type":"Answer","text":st(a)}} for q,a in qs]}
 open('code-injection-header.html','w').write('<script type="application/ld+json">\n'+json.dumps(il,ensure_ascii=False,indent=1)+'\n</script>\n<script type="application/ld+json">\n'+json.dumps(faq,ensure_ascii=False,indent=1)+'\n</script>\n')
 txt=re.sub(r'<(script|style)[^>]*>.*?</\1>','',s,flags=re.S); txt=re.sub(r'<[^>]+>',' ',txt)

@@ -1,13 +1,13 @@
 # Black Friday piano deals: publishing notes
 
-**New page** (Pages → New page). URL slug: `black-friday-piano-deals`. The slug has no year, so you can update the same page next November and keep its rankings.
+**Page** (Pages). URL slug stays `black-friday-piano-deals` for Cyber Monday: changing it would break the links you've already shared. The slug has no year, so you can update the same page next November and keep its rankings.
 
 | Field | Value |
 |---|---|
-| Page title | Black Friday Piano Deals 2026: Up to 24% Off Roland, Yamaha & More |
-| Meta title (55 chars) | Black Friday Piano Deals: Up to 24% Off Roland & Yamaha |
-| Meta description (154 chars) | 🔥 Up to 24% off the digital pianos a piano teacher actually recommends: Roland FP-10 24% off, Yamaha P-225 16% off and more. Checked. Ends Cyber Monday. |
-| Excerpt | Up to 24% off the digital pianos a piano teacher recommends: Roland FP-10 24% off, Alesis Recital Pro MKII 19% off, Yamaha P-225 16% off. |
+| Page title | Cyber Monday Piano Deals 2026: Up to 24% Off Roland, Yamaha & More |
+| Meta title (56 chars) | Cyber Monday Piano Deals: Up to 24% Off Roland & Yamaha |
+| Meta description (155 chars) | ⏰ Last chance: up to 24% off the digital pianos a piano teacher recommends. Roland FP-10 24% off, Yamaha P-225 16% off. Black Friday prices end tonight. |
+| Excerpt | Black Friday prices are still on for Cyber Monday: Roland FP-10 24% off, Alesis Recital Pro MKII 19% off, Yamaha P-225 16% off. Ends Monday night. |
 | Author | Katarina |
 | Feature image | `black-friday-piano-deals-featured.webp`. It's used for search and share previews only (see step 3). Alt: Black Friday piano deals 2026 |
 | Facebook / X image | `black-friday-piano-deals-social.webp` |
