@@ -62,7 +62,7 @@ export const UDEMY = {
 // the sale prices and the coupon on the checkout link.
 export const PROMO = {
   active: true,
-  name: 'Black Friday',
+  name: 'Cyber Monday',
   code: 'SAVE20',
   percent: 20,
 };
