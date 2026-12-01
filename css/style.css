@@ -207,12 +207,8 @@ button.btn { cursor: pointer; font: inherit; font-weight: 600; justify-self: sta
 .site-footer ul { list-style: none; margin: 0; padding: 0; }
 .site-footer li { margin-bottom: .35rem; }
 .site-footer .legal { border-top: 1px solid #3a2d26; margin-top: 2rem; padding-top: 1rem; font-size: .85rem; color: #b9a998; }
-.aff { display: block; margin: 2rem 0; }
-.aff img { border-radius: var(--radius); box-shadow: var(--shadow); }
-.aff small { color: var(--muted); }
 
 @media print { .site-header, .site-footer, .keys, .cta, .menu-btn { display: none; } body { background: #fff; color: #000; } }
-.aff img { width: 100%; max-width: 240px; }
 
 /* Utilities (kept as classes so the CSP can forbid inline styles) */
 .pt { padding-top: 2rem; }
@@ -222,3 +218,29 @@ button.btn { cursor: pointer; font: inherit; font-weight: 600; justify-self: sta
 .mt-15 { margin-top: 1.5rem; }
 .measure { max-width: 62ch; }
 .narrow.flush { margin-left: 0; }
+
+/* Pianoforall promo card */
+.promo { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin: 2.5rem 0; background: var(--card);
+  border: 1px solid var(--line); border-top: 4px solid var(--brass); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+.promo-media { display: block; background: #f4f1ea; }
+.promo-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 80%; transition: transform .4s ease; }
+.promo:hover .promo-media img { transform: scale(1.03); }
+.promo-body { padding: clamp(1.3rem, 3vw, 2rem); }
+.promo .eyebrow { margin-bottom: .6rem; }
+.prose .promo-title, .promo-title { font-size: clamp(1.35rem, 1.2vw + 1rem, 1.7rem); border: 0; padding: 0; margin: 0 0 .7rem; }
+.promo-title a { color: var(--ink); text-decoration: none; }
+.promo-title a:hover { color: var(--red-ink); }
+.promo-body > p { color: var(--muted); margin-bottom: .9rem; }
+.prose .promo-list, .promo-list { list-style: none; padding: 0; margin: 0 0 1.3rem; }
+.promo-list li { position: relative; padding-left: 1.7rem; margin-bottom: .45rem; font-weight: 500; }
+.promo-list li::before { content: ""; position: absolute; left: 0; top: .35em; width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--brass); }
+.promo-list li::after { content: ""; position: absolute; left: .38rem; top: .55em; width: .3rem; height: .55rem; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.promo-btn { font-size: 1.05rem; padding: .85rem 1.6rem; box-shadow: 0 4px 14px rgba(122, 31, 43, .28); }
+.promo-btn span { display: inline-block; transition: transform .2s; }
+.promo-btn:hover span { transform: translateX(3px); }
+.promo-fine { font-size: .85rem; color: var(--muted); margin: .7rem 0 0; }
+@media (max-width: 680px) {
+  .promo { grid-template-columns: 1fr; }
+  .promo-media { aspect-ratio: 16 / 9; }
+  .promo-btn { display: block; text-align: center; }
+}
