@@ -55,5 +55,5 @@ The countdown switches to "Deals have ended" on its own. Change the title to "Be
 - **Still on:** Roland FP-10 −24%, Yamaha P-225 −16%, Yamaha P-45 −11%, Casio PX-S1100 ~18% below its usual $730, Roland FP-90X "365-day low price" (shown as "Lowest price in a year", no %).
 - **Ended:** Alesis Recital Pro MKII ($349) and Donner DEP-20 ($498.99), both marked "No deal".
 - **Page changes:** retitled "Holiday Piano Deals", countdown removed (Amazon gives no end date), FAQ rewritten for after Cyber Monday.
-- **To fix:** the Roland FP-30X link (`amzn.to/49rJq4G`) opens a white FP-30X bundle sold by Austin Bazaar. Replace it with a SiteStripe link for the standard black FP-30X.
-- **Not re-checked:** P-145BT, ES920 and CLP-835 were not re-checked; they are still marked "No deal".
+- **Fixed:** the Roland FP-30X link is now `link.amazon/B0iYSOiJW` (standard black FP-30X, B08SBZW46G, $649.99, no deal). It replaces `amzn.to/49rJq4G`, which went to a white bundle. Also replaced on /best-beginner-pianos/.
+- **Yamaha P-145BT:** −6% ($499.99, typical $529.99). ES920 and CLP-835 were not re-checked and are still marked "No deal".
