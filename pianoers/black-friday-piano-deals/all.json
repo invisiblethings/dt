@@ -46,51 +46,6 @@
    "group": "u500"
   },
   {
-   "id": "alesis-recital-pro-mkii",
-   "rank": 3,
-   "best": "Cheapest deal",
-   "name": "Alesis Recital Pro MKII",
-   "price": "about $350",
-   "usual": "about $350",
-   "target": "$320",
-   "img": [
-    "2026/11/Alesis-Recital-Pro-MKII-Reviewed.jpg",
-    "Alesis Recital Pro MKII 88-key digital piano in black"
-   ],
-   "amz": "https://link.amazon/B05fyH297",
-   "rev": "/alesis-recital-pro-review/",
-   "verdict": "The cheapest 88 weighted keys I'd still recommend, now 19% off, with a sustain pedal in the box. Great value for occasional players.",
-   "plate": [
-    [
-     "Action",
-     "Hammer action"
-    ],
-    [
-     "Polyphony",
-     "64"
-    ],
-    [
-     "Bluetooth",
-     "No"
-    ],
-    [
-     "Weight",
-     "23 lbs"
-    ]
-   ],
-   "pros": [
-    "Sustain pedal included",
-    "USB audio and MIDI",
-    "Runs on 6 AA batteries"
-   ],
-   "cons": [
-    "Light, springy keys",
-    "Flat piano sound"
-   ],
-   "off": 19,
-   "group": "u500"
-  },
-  {
    "id": "casio-privia-px-s1100",
    "rank": 4,
    "best": "Best for small spaces",
@@ -141,11 +96,11 @@
    "id": "donner-dep-20",
    "group": "u500",
    "name": "Donner DEP-20",
-   "off": 22,
+   "off": 0,
    "best": "Complete setup in one box",
    "amz": "https://link.amazon/B0c6elDA9",
    "read": null,
-   "verdict": "A budget brand, but a generous bundle: 88 weighted keys, a furniture-style stand and three pedals in the box. Key feel and sound are a step below the Roland, Kawai and Yamaha here; buy it for the complete setup."
+   "verdict": "A budget brand with a generous bundle: weighted keys, a furniture-style stand and three pedals. Its Cyber Monday deal has ended, and at its usual price the Yamaha P-45 is the better buy."
   },
   {
    "id": "yamaha-p-45",
@@ -171,7 +126,7 @@
     "https://pianoers.com/yamaha-p-145-review/",
     "Full review"
    ],
-   "verdict": "My #1 beginner piano, at its normal price this week. Still the safest pick if you want it today; otherwise the Roland FP-10 deal is the better buy."
+   "verdict": "My #1 beginner piano, at its normal price right now. Still the safest pick if you want it today; otherwise the Roland FP-10 deal is the better buy."
   },
   {
    "id": "yamaha-p-225",
@@ -197,7 +152,7 @@
     "https://pianoers.com/best-digital-piano/#roland-fp-30x",
     "Read more"
    ],
-   "verdict": "The FP-10's PHA-4 keys plus Bluetooth audio, 256-note polyphony and bigger speakers. Not on sale this week, so the FP-10 at 24% off is the smarter buy for most people."
+   "verdict": "The FP-10's PHA-4 keys plus Bluetooth audio, 256-note polyphony and bigger speakers. Not on sale right now, so the FP-10 at 24% off is the smarter buy for most people."
   },
   {
    "id": "kawai-es120",
@@ -210,7 +165,7 @@
     "https://pianoers.com/best-digital-piano/#kawai-es120",
     "Read more"
    ],
-   "verdict": "Kawai's answer to the FP-30X and P-225, with Bluetooth MIDI and audio and Kawai's warmer piano tone. Not discounted this week."
+   "verdict": "Kawai's answer to the FP-30X and P-225, with Bluetooth MIDI and audio and Kawai's warmer piano tone. Not discounted right now."
   },
   {
    "id": "kawai-es920",
@@ -223,7 +178,7 @@
     "https://pianoers.com/best-digital-piano/#kawai-es920",
     "Read more"
    ],
-   "verdict": "Responsive Hammer III keys with let-off and strong 20 W + 20 W speakers. Not discounted this week."
+   "verdict": "Responsive Hammer III keys with let-off and strong 20 W + 20 W speakers. Not discounted right now."
   },
   {
    "id": "roland-fp-90x",
@@ -236,7 +191,8 @@
     "https://pianoers.com/best-digital-piano/#roland-fp-90x",
     "Read more"
    ],
-   "verdict": "Roland's flagship portable: PHA-50 wood-hybrid keys and a 60 W four-speaker system. Not discounted this week."
+   "verdict": "Roland's flagship portable: PHA-50 wood-hybrid keys and a 60 W four-speaker system. Amazon shows it at its lowest price in a year.",
+   "tag": "Lowest price in a year"
   },
   {
    "id": "kawai-kdp120",
@@ -249,7 +205,7 @@
     "https://pianoers.com/best-digital-piano/#kawai-kdp120",
     "Read more"
    ],
-   "verdict": "A real home piano with a furniture cabinet, three pedals and Bluetooth MIDI. Not discounted this week."
+   "verdict": "A real home piano with a furniture cabinet, three pedals and Bluetooth MIDI. Not discounted right now."
   },
   {
    "id": "yamaha-clp-835",
@@ -262,7 +218,7 @@
     "https://pianoers.com/best-digital-piano/#yamaha-clp-835",
     "Read more"
    ],
-   "verdict": "The sweet spot of the Clavinova range: GrandTouch-S keys and CFX and B\u00f6sendorfer samples. Not discounted this week."
+   "verdict": "The sweet spot of the Clavinova range: GrandTouch-S keys and CFX and B\u00f6sendorfer samples. Not discounted right now."
   },
   {
    "id": "kawai-es60",
@@ -275,18 +231,45 @@
     "https://pianoers.com/best-beginner-pianos/#3-kawai-es60",
     "Read more"
    ],
-   "verdict": "The best piano sound under $500, from Shigeru Kawai concert grand samples. At its usual price this week, but still my pick if tone matters most to you."
+   "verdict": "The best piano sound under $500, from Shigeru Kawai concert grand samples. At its usual price right now, but still my pick if tone matters most to you."
+  },
+  {
+   "id": "alesis-recital-pro-mkii",
+   "group": "u500",
+   "name": "Alesis Recital Pro MKII",
+   "off": 0,
+   "best": "Cheapest pick, pedal included",
+   "amz": "https://link.amazon/B05fyH297",
+   "read": [
+    "https://pianoers.com/alesis-recital-pro-review/",
+    "Full review"
+   ],
+   "verdict": "The cheapest 88 weighted keys I'd still recommend, with a sustain pedal in the box. Its Cyber Monday deal has ended; at its usual price it's still fair value for occasional players."
   }
  ],
- "hero_extra": {
-  "id": "yamaha-p-225",
-  "name": "Yamaha P-225",
-  "off": 16,
-  "img": [
-   "2026/11/Yamaha-P-225.jpg",
-   "Yamaha P-225 88-key digital piano in black"
-  ],
-  "amz": "https://link.amazon/B03U3FoDf",
-  "why": "Best Yamaha under $1,000"
- }
+ "hero_extra": [
+  {
+   "id": "yamaha-p-225",
+   "name": "Yamaha P-225",
+   "off": 16,
+   "img": [
+    "2026/11/Yamaha-P-225.jpg",
+    "Yamaha P-225 88-key digital piano in black"
+   ],
+   "amz": "https://link.amazon/B03U3FoDf",
+   "why": "Best Yamaha under $1,000"
+  },
+  {
+   "id": "roland-fp-90x",
+   "name": "Roland FP-90X",
+   "off": 0,
+   "badge": "Year low",
+   "img": [
+    "2026/03/Roland-FP-90X-Pianoers.jpg",
+    "Roland FP-90X 88-key digital piano in black"
+   ],
+   "amz": "https://link.amazon/B0ejSfSoG",
+   "why": "Lowest price in a year"
+  }
+ ]
 }

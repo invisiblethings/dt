@@ -4,10 +4,10 @@
 
 | Field | Value |
 |---|---|
-| Page title | Cyber Monday Piano Deals 2026: Up to 24% Off Roland, Yamaha & More |
-| Meta title (56 chars) | Cyber Monday Piano Deals: Up to 24% Off Roland & Yamaha |
-| Meta description (155 chars) | ⏰ Last chance: up to 24% off the digital pianos a piano teacher recommends. Roland FP-10 24% off, Yamaha P-225 16% off. Black Friday prices end tonight. |
-| Excerpt | Black Friday prices are still on for Cyber Monday: Roland FP-10 24% off, Alesis Recital Pro MKII 19% off, Yamaha P-225 16% off. Ends Monday night. |
+| Page title | Holiday Piano Deals 2026: Up to 24% Off Roland & Yamaha (Still On After Cyber Monday) |
+| Meta title (56 chars) | Holiday Piano Deals: Up to 24% Off Roland FP-10 & Yamaha |
+| Meta description (152 chars) | Cyber Monday is over, but these piano deals aren't: Roland FP-10 24% off, Yamaha P-225 16% off, P-45 11% off. Re-checked by a piano teacher on Dec 2. |
+| Excerpt | Some piano deals outlasted Cyber Monday: Roland FP-10 24% off, Yamaha P-225 16% off, Yamaha P-45 11% off, and the Roland FP-90X at a 12-month low. |
 | Author | Katarina |
 | Feature image | `black-friday-piano-deals-featured.webp`. It's used for search and share previews only (see step 3). Alt: Black Friday piano deals 2026 |
 | Facebook / X image | `black-friday-piano-deals-social.webp` |
@@ -50,3 +50,10 @@ The page shows **percentages only, no dollar prices**. It covers all **14 digita
 
 ## After Cyber Monday
 The countdown switches to "Deals have ended" on its own. Change the title to "Best Time to Buy a Digital Piano (and What's a Good Price)" and the hero line to match. The deal checker and target prices stay useful all year, and you can switch the title back next November.
+
+## December 2 update
+- **Still on:** Roland FP-10 −24%, Yamaha P-225 −16%, Yamaha P-45 −11%, Casio PX-S1100 ~18% below its usual $730, Roland FP-90X "365-day low price" (shown as "Lowest price in a year", no %).
+- **Ended:** Alesis Recital Pro MKII ($349) and Donner DEP-20 ($498.99), both marked "No deal".
+- **Page changes:** retitled "Holiday Piano Deals", countdown removed (Amazon gives no end date), FAQ rewritten for after Cyber Monday.
+- **To fix:** the Roland FP-30X link (`amzn.to/49rJq4G`) opens a white FP-30X bundle sold by Austin Bazaar. Replace it with a SiteStripe link for the standard black FP-30X.
+- **Not re-checked:** P-145BT, ES920 and CLP-835 were not re-checked; they are still marked "No deal".
