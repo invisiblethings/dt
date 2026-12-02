@@ -178,6 +178,7 @@ Real-visitor numbers (Core Web Vitals) appear in Search Console about four weeks
 
 ## Changelog
 
+- **1.7.9** (2 Dec 2026). Holiday deals. Until December 31 (Pacific time) every Amazon button says **"Check Current Deal on Amazon"**; it switches back to "View on Amazon" on its own on January 1. The site banner now says "Holiday piano deals are still on: up to 24% off the pianos we tested" with a "See the deals" button to `/black-friday-piano-deals/`, until December 31 in the visitor's time zone. The banner no longer shows on the page it links to.
 - **1.7.8** (29 Nov 2026). Cyber Monday. From November 29 (Pacific time) the Amazon buttons say **"Cyber Monday Deal on Amazon"** instead of "Black Friday Deal on Amazon"; they still switch back to "View on Amazon" on December 1. The site banner shows "Cyber Monday piano deals are live" on Sunday and "Cyber Monday: last day for deals" on Monday, both linking to the deals page.
 - **1.7.7** (27 Nov 2026). Fix: pages with verdict cards (such as the Black Friday deals page) showed the page title squeezed into a narrow column. The two-column header with the feature image beside the title now applies to posts only.
 - **1.7.6** (27 Nov 2026). The Black Friday and Cyber Monday banners now link to the new **Black Friday piano deals** page (`/black-friday-piano-deals/`), with the button "See the deals". Publish that page before installing this version.
