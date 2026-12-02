@@ -5,7 +5,7 @@ T='#2e6475';A='#f6b31e';INK='#15191c';MU='#56666e';LINE='#d9e2e5'
 steps=[('1','Price history','Paste the link into camelcamelcamel or Keepa. Same as last month? Not a deal.'),('2','Exact model','P-145 vs P-145BT. Recital Pro vs MKII. The photos often match; the specs don\'t.'),('3','Who sells it','"Ships from and sold by Amazon" or the brand. Be wary of odd third-party prices.'),('4','The bundle','A good pedal and stand: worth it. A toy footswitch and earbuds: not.'),('5','Return window','Holiday returns usually run into January. Keep the box.')]
 cards=''.join(f'<div class="card" style="padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px"><div style="width:42px;height:42px;border-radius:50%;background:{A};color:#1b1400;display:grid;place-items:center;font-weight:800;font-size:22px">{n}</div><div style="font-size:22px;font-weight:800;line-height:1.15">{t}</div><div style="font-size:16px;font-family:Lora,serif;color:#33424a;line-height:1.4">{d}</div></div>' for n,t,d in steps)
 body=f'<div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px">{cards}</div><div class="card" style="margin-top:16px;padding:14px 20px;font-size:18px;background:{INK};color:#fff;border:0"><b style="color:{A}">Rule of thumb:</b> if today\'s price beats the "good deal" price in our table, buy. If not, wait.</div>'
-imgs={'black-friday-piano-deal-checklist':(560,page(560,'Before you buy','Is it a real Black Friday deal?',body,'Pianoers.com · Black Friday piano deals 2026'))}
+imgs={'piano-deal-checklist':(560,page(560,'Before you buy','Is it a real Black Friday deal?',body,'Pianoers.com · Black Friday piano deals 2026'))}
 ws=white_seq('C2','C7'); kbs,kw=keyboard(ws,ww=1200/len(ws),wh=150,fill={'C4':A,'E4':A,'G4':A},stroke='#3a4449',black='#0b0f11')
 def hero(h):
     tags=[('Roland FP-10','24%'),('Yamaha P-225','16%'),('Yamaha P-45','11%')]
@@ -22,6 +22,6 @@ p{{font-size:26px;color:#c9d4d8;margin-top:18px;line-height:1.3;width:560px}}
 </style></head><body><div class="t"><div class="e">STILL ON · UP TO 24% OFF</div><h1>Holiday<br><span>Piano Deals</span></h1><p>Up to 24% off the digital pianos a piano teacher actually recommends.</p></div>
 <div class="tags">{tg}</div><div class="b">PIANOERS.COM</div>
 <div class="kb"><svg viewBox="0 0 {kw} 150" style="width:100%;display:block">{kbs}</svg></div></body></html>'''
-imgs['black-friday-piano-deals-featured']=(800,hero(800))
-imgs['black-friday-piano-deals-social']=(630,hero(630))
+imgs['piano-deals-featured']=(800,hero(800))
+imgs['piano-deals-social']=(630,hero(630))
 json.dump(imgs,open('imgs.json','w'))

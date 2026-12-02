@@ -1,6 +1,6 @@
 import re, json, html as H
 from PIL import Image
-Y='2026/11'; B='https://pianoers.com/content/images'; U='https://pianoers.com/black-friday-piano-deals/'
+Y='2026/12'; B='https://pianoers.com/content/images'; U='https://pianoers.com/black-friday-piano-deals/'
 D=json.load(open('all.json')); FULL=D['full']; MINI=D['compact']
 def src(path,w=600): return f'{B}/size/w{w}/format/webp/{path}'
 def pill(o,tag=None): return f'<span class="bfp-pill on">{o}% off</span>' if o else (f'<span class="bfp-pill on">{tag}</span>' if tag else '<span class="bfp-pill off">No deal</span>')

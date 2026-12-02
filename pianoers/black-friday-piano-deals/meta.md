@@ -9,8 +9,8 @@
 | Meta description (152 chars) | Cyber Monday is over, but these piano deals aren't: Roland FP-10 24% off, Yamaha P-225 16% off, P-45 11% off. Re-checked by a piano teacher on Dec 2. |
 | Excerpt | Some piano deals outlasted Cyber Monday: Roland FP-10 24% off, Yamaha P-225 16% off, Yamaha P-45 11% off, and the Roland FP-90X at a 12-month low. |
 | Author | Katarina |
-| Feature image | `black-friday-piano-deals-featured.webp`. It's used for search and share previews only (see step 3). Alt: Black Friday piano deals 2026 |
-| Facebook / X image | `black-friday-piano-deals-social.webp` |
+| Feature image | `piano-deals-featured.webp`. It's used for search and share previews only (see step 3). Alt: Black Friday piano deals 2026 |
+| Facebook / X image | `piano-deals-social.webp` |
 | Code injection → Page header | `code-injection-header.html` (ItemList of the 6 pianos + FAQPage, 7 questions, matching the visible FAQ word for word) |
 
 ## How to publish
@@ -57,3 +57,6 @@ The countdown switches to "Deals have ended" on its own. Change the title to "Be
 - **Page changes:** retitled "Holiday Piano Deals", countdown removed (Amazon gives no end date), FAQ rewritten for after Cyber Monday.
 - **Fixed:** the Roland FP-30X link is now `link.amazon/B0iYSOiJW` (standard black FP-30X, B08SBZW46G, $649.99, no deal). It replaces `amzn.to/49rJq4G`, which went to a white bundle. Also replaced on /best-beginner-pianos/.
 - **Yamaha P-145BT:** −6% ($499.99, typical $529.99). ES920 and CLP-835 were not re-checked and are still marked "No deal".
+
+## Image file names (December 2)
+Renamed to evergreen names that work for any sale and the year-round version: `piano-deals-featured.webp`, `piano-deals-social.webp` and `piano-deal-checklist.webp`. Upload them in December; the article loads the checklist from `/content/images/2026/12/`. The old `black-friday-…` files can stay in Ghost, because nothing links to them any more.
