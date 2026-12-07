@@ -11,7 +11,7 @@
 | Tags | Courses (primary), as now |
 | Author | Katarina, as now |
 | Feature image | Keep the current one (`2024/05/Piano-Career-Academy---Review.jpg`). Alt: Piano Career Academy review |
-| Code injection → Post header | Paste `code-injection-header.html`: FAQPage with 10 questions |
+| Code injection → Post header | Paste `code-injection-header.html`: FAQPage with 11 questions |
 
 ## How to replace the content
 1. Select everything in the editor, delete it, add an **HTML card** and paste all of `article.html`.
@@ -20,8 +20,11 @@
 
 The 4 old 2024 screenshots (beginner course, intermediate courses, Ilinca, pricing) are no longer used. They were large PNGs flagged in the site audit.
 
-## Important: no hands-on claims
-The text does **not** say Katarina bought or used a membership. It's based on PCA's free sample tutorials, its course, membership and refund pages, and its about page, checked December 2026. If Katarina has used PCA as a member, add 2–3 sentences of real experience in "How does Piano Career Academy teach?" and the verdict. That would make the review much stronger.
+## Hands-on experience and user evidence
+- The review is now written from Katarina's own short use of PCA ("I used PCA for a while myself"). The experience paragraphs stick to what she confirmed matches the Piano World diary: very thorough piece-by-piece analysis, technique built on relaxation, Nikolaev's book as the beginner course, longer videos later on, and working alone between videos.
+- New section "My experience with Piano Career Academy", plus one sentence in the verdict.
+- User evidence: the 3-month member diary on Piano World (Feb to May 2017, 260 posts), linked and quoted once ("extremely well thought out with excellent presentation"). The text says the diary is from 2017 and that prices and the feedback program have changed since.
+- New FAQ: "How long does the Piano Career Academy beginner course take?"
 
 ## Fixed from the old post
 - Removed the "concert pianist" persona ("As a concert pianist…", "As a professional pianist myself, I've seen firsthand…")
