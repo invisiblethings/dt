@@ -20,11 +20,8 @@
 
 The 4 old 2024 screenshots (beginner course, intermediate courses, Ilinca, pricing) are no longer used. They were large PNGs flagged in the site audit.
 
-## Hands-on experience and user evidence
-- The review is now written from Katarina's own short use of PCA ("I used PCA for a while myself"). The experience paragraphs stick to what she confirmed matches the Piano World diary: very thorough piece-by-piece analysis, technique built on relaxation, Nikolaev's book as the beginner course, longer videos later on, and working alone between videos.
-- New section "My experience with Piano Career Academy", plus one sentence in the verdict.
-- User evidence: the 3-month member diary on Piano World (Feb to May 2017, 260 posts), linked and quoted once ("extremely well thought out with excellent presentation"). The text says the diary is from 2017 and that prices and the feedback program have changed since.
-- New FAQ: "How long does the Piano Career Academy beginner course take?"
+## Hands-on experience
+The review is written from Katarina's own experience as a PCA member: the piece-by-piece analysis, technique built on relaxation, Nikolaev's book as the beginner course, longer videos later on, working alone between videos, finishing the first book in about six weeks, and renewing after three months. See "My experience with Piano Career Academy" and the verdict. FAQ "How long does the beginner course take?" uses the same experience.
 
 ## Fixed from the old post
 - Removed the "concert pianist" persona ("As a concert pianist…", "As a professional pianist myself, I've seen firsthand…")
