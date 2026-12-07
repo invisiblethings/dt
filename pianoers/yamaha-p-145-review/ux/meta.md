@@ -41,3 +41,14 @@ Fixed:
 
 ## Optional
 The Alesis review shows a score (3.4/5) and Google can show review stars for it. This review has no score, so the Review schema has no rating. If Richard wants a score for the P-145BT, add it to the verdict card and I'll add the rating to the schema.
+
+## P-45 update (Dec 7)
+The old text said the P-45 is found "used or as leftover stock only". That's wrong for the US: it's still sold new, about $450 and often on sale for around $400 (Amazon $399.99 on Dec 2; Musician's Friend lists it at $449.99). Yamaha did replace it with the P-145 in 2023, and it's discontinued in some other countries.
+
+Changed:
+- P-45 section intro: still sold new in the US, about $450, often around $400
+- Comparison table, Price row: "About $450 new, often on sale for around $400". Winner: "P-45 (cheaper)"
+- Bottom Line: "budget stops at about $400 → P-45" and "can stretch to the P-145BT (usually about $100 more) → P-145BT", replacing the old "under $420" and "$50 gap" rules
+- New Amazon button for the P-45 under the Bottom Line, using your link https://link.amazon/B0fnYYCIq (checked: goes to the P-45 listing, B00UJ9LNDK, with the pianoers-20 tag). The button starts with "Yamaha P-45:" so the theme doesn't relabel it and readers can tell it apart from the P-145BT buttons.
+- Alternatives: new "Lowest price for a Yamaha?" entry for the P-45
+- New FAQ "Is the Yamaha P-45 discontinued?" (FAQ schema now has 10 questions; paste the new code-injection-header.html)
