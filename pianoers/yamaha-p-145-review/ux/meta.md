@@ -6,7 +6,7 @@ URL stays the same: `/yamaha-p-145-review/`. The text is the same as the live po
 1. Upload the 3 images from `yamaha-p-145-review-images.zip`. The HTML expects them at `/content/images/2026/12/`.
 2. In the editor, delete everything (all the HTML cards **and** the YouTube embed card; the video is now inside the HTML) and paste `article.html` into one HTML card.
 3. **Code injection → Post header:** paste `code-injection-header.html` (Product + Review with pros and cons, and FAQPage with 9 questions). The old FAQ script inside the article body has been removed, so FAQ schema isn't duplicated.
-4. **Meta description** (165 chars): The Yamaha P-145 and P-145BT are still my #1 piano for beginners in 2026. Hands-on review after 3 years: feel, sound, specs, P-145 vs BT vs P-45, real pros and cons.
+4. **Meta description** (155 chars): The Yamaha P-145 and P-145BT are still my #1 beginner piano in 2026. Hands-on review after 3 years: feel, sound, specs, P-145 vs BT vs P-45, pros and cons.
    The old one said "after 2 years", but the article says three years.
 5. Keep the title, feature image and slug.
 
