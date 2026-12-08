@@ -1,0 +1,29 @@
+# Best Digital Pianos: Thomann removal and UX update (Dec 8)
+
+Built from the live article as of 8 December 2026 (`live-content-2026-12-08.html`). Run `python3 transform.py && python3 stage2.py` to rebuild `article.html` from it.
+
+## How to update
+1. Open the post. Its content is one HTML card: replace everything in it with `article.html`. The file already includes the `kg-card` markers, which Ghost ignores inside the card.
+2. No new images to upload. Code injection, title, meta and feature image stay as they are; none of them mention Thomann.
+
+## Removed
+- All 12 Thomann buttons (piano.al links) and the "US/Canada" and "EU/Your Country" labels. Each pick now has one button: Amazon, or Kawai / Guitar Center for the CN301 and CLP-885 as before.
+- "In Europe, Thomann sells its successor, the Roland FP-40" (FP-30X card)
+- "In Europe, Thomann stocks almost every model on this page…" (Where to buy)
+- "Buttons to Amazon and Thomann are affiliate links" → "Buttons to Amazon are affiliate links"
+- The CSS for the two-store button layout
+
+## Readability and UX
+- **Jump links** under the quick answer, to every main section
+- **Comparison:** the 7-column table, which squeezed into a name and a cut-off button on phones, is now a list:
+  - desktop: model and "best for", price, key action, weight, and a compact "Price on Amazon" button
+  - phones: one card per piano, with price, action and weight side by side
+  - sound and speakers are still listed on each piano's own card further down
+- **Two summary images with tiny text** ("by budget" and "which should you buy") are replaced by one HTML "Which digital piano should you buy?" picker. It has real text, and each piano links to its verdict.
+- **Under $500:** the bullet list with six stacked buttons, plus the separate image gallery, is now 3 cards with a photo, text, a review link and one Amazon button. On phones the photo sits beside the text.
+- **Key actions image** → an HTML table with Entry / Step up / Flagship badges. Same data, readable on phones.
+- **Weights image** → HTML bars with the weight in lb.
+
+## Also fixed
+- US spelling: practise → practice, colours → colors, favourite → favorite
+- Weights now show lb first, e.g. "24.5 lb (11.1 kg)", in the text, the spec boxes and the comparison list
