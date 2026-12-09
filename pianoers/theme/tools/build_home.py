@@ -42,7 +42,7 @@ TOPICS = [
      ['acoustic-vs-digital-piano', 'loog-piano', 'how-the-piano-works', 'are-piano-keys-still-made-of-ivory'],
      '/best-digital-piano/', 'The best digital pianos'),
     ('care', 'Piano care and maintenance',
-     'Humidity, tuning and do-it-yourself fixes, explained by a concert pianist.',
+     'Humidity, tuning and do-it-yourself fixes, explained by a piano teacher.',
      'Care',
      ['piano-dehumidifier-101-why-it-is-important', 'piano-humidifier', 'how-to-tune-a-piano-a-simple-guide', 'piano-diy-repair-guide'],
      '/how-to-clean-and-maintain-your-piano/', 'How to clean and maintain your piano'),
@@ -141,6 +141,8 @@ HOME = '''{{!< default}}
         </div>
     </div>
 </section>
+
+{{> "home-deals"}}
 
 <section class="pz-wrap pz-home-section pz-paths" aria-labelledby="pz-paths-h">
     <div class="pz-section-head"><div><h2 id="pz-paths-h" class="pz-section-title">Where are you on your piano journey?</h2><p class="pz-section-dek">Pick where you are today, and start with the three guides that matter most.</p></div></div>

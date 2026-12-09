@@ -1,0 +1,30 @@
+{{#if @custom.show_seasonal_banner}}
+<section class="pz-wrap pz-home-section pz-home-deals" id="pz-home-deals" aria-labelledby="pz-deals-h" hidden data-until="2027-01-01">
+    <div class="pz-deals-card">
+        <div class="pz-deals-copy">
+            <span class="pz-eyebrow">Holiday piano deals</span>
+            <h2 id="pz-deals-h">Up to 24% off the pianos we tested</h2>
+            <p>Cyber Monday is over, but some of our top picks are still discounted. Every deal is on a piano a teacher actually recommends.</p>
+            <a class="pz-btn pz-btn-buy" href="/black-friday-piano-deals/" data-deals-cta>See all holiday deals {{> "icons/arrow"}}</a>
+            <p class="pz-deals-note">Discounts checked December 2. Deals change often.</p>
+        </div>
+        <div class="pz-deals-tiles">
+            <a class="pz-deal-tile" href="/black-friday-piano-deals/#roland-fp-10"><span class="pz-deal-off">24% off</span><img src="/content/images/size/w300/format/webp/2026/03/Roland-FP10-Reviewed.jpg" alt="Roland FP-10" width="300" height="300" loading="lazy"><b>Roland FP-10</b></a>
+            <a class="pz-deal-tile" href="/black-friday-piano-deals/#casio-privia-px-s1100"><span class="pz-deal-off">18% off</span><img src="/content/images/size/w300/format/webp/2025/05/Casio-Privia-PX-S1100-Reviewed.jpg" alt="Casio Privia PX-S1100" width="300" height="300" loading="lazy"><b>Casio PX-S1100</b></a>
+            <a class="pz-deal-tile" href="/black-friday-piano-deals/#yamaha-p-225"><span class="pz-deal-off">16% off</span><img src="/content/images/size/w300/format/webp/2026/11/Yamaha-P-225.jpg" alt="Yamaha P-225" width="300" height="300" loading="lazy"><b>Yamaha P-225</b></a>
+        </div>
+    </div>
+</section>
+<script>
+(function () {
+    var s = document.getElementById('pz-home-deals');
+    if (!s) return;
+    var p = s.getAttribute('data-until').split('-');
+    if (new Date() < new Date(+p[0], +p[1] - 1, +p[2])) s.hidden = false;
+    s.addEventListener('click', function (e) {
+        var a = e.target.closest('a');
+        if (a) (window.dataLayer = window.dataLayer || []).push({ event: 'promo_click', promo_id: 'home-holiday-deals-2026', link_url: a.href });
+    });
+})();
+</script>
+{{/if}}
