@@ -244,3 +244,5 @@ button.btn { cursor: pointer; font: inherit; font-weight: 600; justify-self: sta
   .promo-media { aspect-ratio: 16 / 9; }
   .promo-btn { display: block; text-align: center; }
 }
+.promo-alt { font-size: .9rem; margin: .9rem 0 0; padding-top: .8rem; border-top: 1px dashed var(--line); color: var(--muted); }
+.promo-alt a { font-weight: 600; }
