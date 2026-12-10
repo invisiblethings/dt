@@ -29,7 +29,7 @@ def btn(a,label=None):
 
 # --- 1. quick picker replaces the two summary images
 s1,_=fig_span('best-digital-piano-by-budget'); _,e2=fig_span('which-digital-piano-should-i-buy')
-cols=[('Just starting out','bdp-g',[('Yamaha P-145BT','The safest first piano.','#under-500'),('Roland FP-10','Best key feel at the price.','#under-500'),('Kawai ES60','Best piano sound at the price.','#under-500')]),
+cols=[('Just starting out','bdp-g',[('Yamaha P-145BT','The safest first piano.','#yamaha-p-145bt'),('Roland FP-10','Best key feel at the price.','#roland-fp-10'),('Kawai ES60','Best piano sound at the price.','#kawai-es60')]),
 ('Want one that lasts','bdp-b',[('Roland FP-30X','My pick for most people.','#roland-fp-30x'),('Kawai ES920','For intermediate to advanced players.','#kawai-es920'),('Roland FP-90X','The best portable, with the best speakers.','#roland-fp-90x')]),
 ('It stays at home','bdp-t',[('Kawai KDP120','A real console under $2,000.','#kawai-kdp120'),('Yamaha CLP-835','The sweet spot of the Clavinova range.','#yamaha-clp-835'),('Yamaha CLP-885','If budget is no object.','#yamaha-clp-885')])]
 pick='<div class="bdp-picker" id="which-should-you-buy"><p class="bdp-picker-title">Which digital piano should you buy?</p><div class="bdp-picker-cols">'
@@ -47,6 +47,7 @@ for r in rows:
     td=re.findall(r'<td>(.*?)</td>',r,re.S)
     href=re.search(r'href="([^"]+)"',td[0]).group(1); name=re.sub('<[^>]+>','',td[0]).strip()
     pid=idmap.get(name,href.lstrip('#'))
+    if href=='#under-500': href='#'+re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-')
     w=td[5]
     m=re.match(r'([\d.]+) kg',w)
     if m: kg=float(m.group(1)); w=f'{kg*2.20462:.1f} lb'.replace('.0 lb',' lb')+f' <small>({m.group(1)} kg)</small>'
@@ -66,7 +67,7 @@ gs,ge=fig_span('kg-gallery')
 imgs=re.findall(r'<img src="([^"]+)"[^>]*alt="([^"]*)"',c[gs:ge])
 cards='<div class="bdp-beg">'
 for (name,text,a),(src,alt) in zip(beg,imgs):
-    cards+=f'<div class="bdp-beg-card"><img src="{src.replace("/content/images/","/content/images/size/w600/")}" alt="{alt}" width="1024" height="1024" loading="lazy"><p class="bdp-beg-name">{name}</p><p class="bdp-beg-text">{text[:1].upper()+text[1:]}</p>{btn(a,"Check price on Amazon")}</div>'
+    cards+=f'<div class="bdp-beg-card" id="{re.sub(r"[^a-z0-9]+","-",name.lower()).strip("-")}"><img src="{src.replace("/content/images/","/content/images/size/w600/")}" alt="{alt}" width="1024" height="1024" loading="lazy"><p class="bdp-beg-name">{name}</p><p class="bdp-beg-text">{text[:1].upper()+text[1:]}</p>{btn(a,"Check price on Amazon")}</div>'
 cards+='</div>'
 assert ul_e<gs
 c=c[:ul_s]+cards+c[ul_e:gs]+c[ge:]
@@ -100,6 +101,13 @@ while True:
 jump='<nav class="bdp-jump" aria-label="Jump to a section">'+''.join(f'<a href="#{h}">{t}</a>' for h,t in [('comparison','Compare all'),('under-500','Under $500'),('under-1000','Under $1,000'),('under-2500','Intermediate &amp; advanced'),('consoles','Home consoles'),('weighted-keys','Key actions'),('portable','Portable'),('brands','Brands'),('buying-guide','How to choose'),('faq','FAQ')])+'</nav>'
 c=c[:k]+'\n'+jump+c[k:]
 
+qa={'Roland FP-30X':'roland-fp-30x','Yamaha P-145BT':'yamaha-p-145bt','Roland FP-10':'roland-fp-10','Kawai ES920':'kawai-es920','Kawai KDP120':'kawai-kdp120','Yamaha CLP-835':'yamaha-clp-835'}
+qs=c.find('<div class="pz-answer"'); qe=c.find('</div>',qs)
+blk=c[qs:qe]
+blk=blk.replace('For most people, the Roland FP-30X (under $700)','For most people, the <a href="#roland-fp-30x">Roland FP-30X</a> (under $700)')
+for n,i in qa.items():
+    if n!='Roland FP-30X': blk=blk.replace(f'<strong>{n}</strong>',f'<strong><a href="#{i}">{n}</a></strong>',1)
+c=c[:qs]+blk+c[qe:]
 CSS='''<style>
 .bdp-jump{display:flex;flex-wrap:wrap;gap:8px;margin:1.4em 0}
 .bdp-jump a{padding:7px 13px;border:1px solid var(--line,#d9e2e5);border-radius:999px;font-size:.86rem;font-weight:700;text-decoration:none;color:var(--ink,#15191c);background:var(--surface,#fff)}
@@ -117,6 +125,7 @@ CSS='''<style>
 .bdp-picker-foot{margin:12px 0 0!important;font-size:.92rem}
 .bdp-cmp{margin:1.2em 0;border:1px solid var(--line,#d9e2e5);border-radius:14px;overflow:hidden;font-size:.9rem}
 .bdp-cmp-row{display:grid;grid-template-columns:1.7fr .9fr 1.4fr .9fr 1.1fr;gap:10px;align-items:center;padding:12px 14px;border-top:1px solid var(--line,#d9e2e5)}
+.bdp-beg-card,.pz-pick{scroll-margin-top:90px}
 .bdp-cmp-head{border-top:0;background:var(--teal-soft,#e2eef1);font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .bdp-cmp-name a{font-weight:800}
 .bdp-cmp-name small{display:block;opacity:.75;margin-top:2px}

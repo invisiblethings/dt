@@ -27,3 +27,8 @@ Built from the live article as of 8 December 2026 (`live-content-2026-12-08.html
 ## Also fixed
 - US spelling: practise → practice, colours → colors, favourite → favorite
 - Weights now show lb first, e.g. "24.5 lb (11.1 kg)", in the text, the spec boxes and the comparison list
+
+## Dec 10: Quick answer links
+- Each piano in the Quick answer box links to its verdict on the page: FP-30X, P-145BT, FP-10, ES920, KDP120 and CLP-835.
+- The 3 beginner cards now have their own anchors (`#yamaha-p-145bt`, `#roland-fp-10`, `#kawai-es60`). The picker and the comparison list link to these instead of the whole under-$500 section.
+- Cards and pick boxes stop a little below the top of the screen, so the sticky header doesn't cover them.
