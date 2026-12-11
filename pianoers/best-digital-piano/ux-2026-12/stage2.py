@@ -77,7 +77,7 @@ s,e=fig_span('digital-piano-weighted-key-actions')
 acts=[('Yamaha','GHC (Graded Hammer Compact)','P-145BT, P-225','Entry'),('Yamaha','GrandTouch-S','CLP-835 (plastic keys), CLP-845 (wooden keys)','Step up'),('Yamaha','GrandTouch','CLP-885: the top Clavinova action','Flagship'),
 ('Roland','PHA-4 Standard','FP-10, FP-30X: escapement, Ivory Feel keytops','Entry'),('Roland','PHA-50','FP-90X: wood and plastic hybrid, escapement','Flagship'),
 ('Kawai','Responsive Hammer Lite (RHL)','ES60','Entry'),('Kawai','Responsive Hammer Compact (RHC / RHC II)','ES120, KDP120','Entry'),('Kawai','Responsive Hammer III (RHIII)','ES920, CN301: triple sensor, counterweights, let-off','Step up'),
-('Casio','Smart Scaled Hammer Action','PX-S1100, PX-S3100','Entry')]
+('Casio','Smart Scaled Hammer Action','<a href="#casio-px-s1100">PX-S1100</a>, <a href="https://link.amazon/B07BbDaDx" rel="sponsored nofollow noopener" target="_blank">PX-S3100</a>','Entry')]
 lvl={'Entry':'bdp-lv-e','Step up':'bdp-lv-s','Flagship':'bdp-lv-f'}
 tb='<div class="pz-table-wrap"><table class="bdp-acts"><thead><tr><th>Brand</th><th>Key action</th><th>In these models</th><th>Level</th></tr></thead><tbody>'+''.join(f'<tr><td>{b}</td><td><strong>{a}</strong></td><td>{m}</td><td><span class="bdp-lv {lvl[l]}">{l}</span></td></tr>' for b,a,m,l in acts)+'</tbody></table></div>'
 cut(s,e,tb)
@@ -119,6 +119,11 @@ for name,code,txt in [('Roland RD-88','B03fuB9wF','Check the RD-88 price on Amaz
     c=c[:k]+'<strong>'+a+name+'</a>'+c[k+len('<strong>'+name):]
     e=c.find('</li>',k)
     c=c[:e]+f'<span class="pz-buy bdp-stage-buy"><a class="pz-btn pz-btn-buy" href="{href}" rel="sponsored nofollow noopener" target="_blank">{txt}</a></span>'+c[e:]
+
+NORD='https://link.amazon/B0cLddxTp'
+c=c.replace(' and the Nord Piano 6</strong>',f' and the <a href="{NORD}" rel="sponsored nofollow noopener" target="_blank">Nord Piano 6</a></strong>',1)
+k=c.find('>Check the CP88 price on Amazon</a>')+len('>Check the CP88 price on Amazon</a>')
+c=c[:k]+f'<a class="pz-btn pz-btn-buy" href="{NORD}" rel="sponsored nofollow noopener" target="_blank">Check the Nord Piano 6 price on Amazon</a>'+c[k:]
 CSS='''<style>
 .bdp-jump{display:flex;flex-wrap:wrap;gap:8px;margin:1.4em 0}
 .bdp-jump a{padding:7px 13px;border:1px solid var(--line,#d9e2e5);border-radius:999px;font-size:.86rem;font-weight:700;text-decoration:none;color:var(--ink,#15191c);background:var(--surface,#fff)}
@@ -137,7 +142,7 @@ CSS='''<style>
 .bdp-cmp{margin:1.2em 0;border:1px solid var(--line,#d9e2e5);border-radius:14px;overflow:hidden;font-size:.9rem}
 .bdp-cmp-row{display:grid;grid-template-columns:1.7fr .9fr 1.4fr .9fr 1.1fr;gap:10px;align-items:center;padding:12px 14px;border-top:1px solid var(--line,#d9e2e5)}
 .bdp-beg-card,.pz-pick{scroll-margin-top:90px}
-.bdp-stage-buy{display:block;margin:8px 0 6px}
+.bdp-stage-buy{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 6px}
 .bdp-cmp-head{border-top:0;background:var(--teal-soft,#e2eef1);font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .bdp-cmp-name a{font-weight:800}
 .bdp-cmp-name small{display:block;opacity:.75;margin-top:2px}

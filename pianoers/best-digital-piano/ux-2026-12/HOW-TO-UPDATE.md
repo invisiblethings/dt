@@ -40,3 +40,7 @@ Built from the live article as of 8 December 2026 (`live-content-2026-12-08.html
   - MP11SE → Amazon B0DPBC3HB1, tag pianoers-20 ✓
   - CP88 → Amazon B07MV2B48Q, tag pianoers-20 ✓
   - RD-88 (link.amazon/B03fuB9wF) → amazon.com/clp/B0D7QKK7BG. That's not a normal product page, and I couldn't see the pianoers-20 tag. Open it yourself; if it isn't the RD-88 listing with your tag, make a new link.
+
+## Dec 11: Nord Piano 6 and PX-S3100
+- Nord Piano 6: name linked, plus its own Amazon button next to the CP88's (link checked: B0DRDK2HX2, tag pianoers-20 ✓)
+- Casio PX-S3100: linked in the key-action table (B0B5FG7V5Y, tag pianoers-20 ✓). The PX-S1100 in the same cell links to its pick card.
