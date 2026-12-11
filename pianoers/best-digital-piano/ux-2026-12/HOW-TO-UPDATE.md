@@ -32,3 +32,11 @@ Built from the live article as of 8 December 2026 (`live-content-2026-12-08.html
 - Each piano in the Quick answer box links to its verdict on the page: FP-30X, P-145BT, FP-10, ES920, KDP120 and CLP-835.
 - The 3 beginner cards now have their own anchors (`#yamaha-p-145bt`, `#roland-fp-10`, `#kawai-es60`). The picker and the comparison list link to these instead of the whole under-$500 section.
 - Cards and pick boxes stop a little below the top of the screen, so the sticky header doesn't cover them.
+
+## Dec 11: stage piano links
+- Roland RD-88, Kawai MP11SE and Yamaha CP88 are linked in the "Best stage pianos" section: on the name, plus a "Check price on Amazon" button under each.
+- RD-88 weight shown as "29.8 lb, or 13.5 kg".
+- Link check:
+  - MP11SE → Amazon B0DPBC3HB1, tag pianoers-20 ✓
+  - CP88 → Amazon B07MV2B48Q, tag pianoers-20 ✓
+  - RD-88 (link.amazon/B03fuB9wF) → amazon.com/clp/B0D7QKK7BG. That's not a normal product page, and I couldn't see the pianoers-20 tag. Open it yourself; if it isn't the RD-88 listing with your tag, make a new link.

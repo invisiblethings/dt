@@ -108,6 +108,17 @@ blk=blk.replace('For most people, the Roland FP-30X (under $700)','For most peop
 for n,i in qa.items():
     if n!='Roland FP-30X': blk=blk.replace(f'<strong>{n}</strong>',f'<strong><a href="#{i}">{n}</a></strong>',1)
 c=c[:qs]+blk+c[qe:]
+
+c=c.replace('It weighs 13.5 kg (<a','It weighs 29.8 lb, or 13.5 kg (<a')
+# --- 7. stage pianos: Amazon links
+for name,code,txt in [('Roland RD-88','B03fuB9wF','Check the RD-88 price on Amazon'),('Kawai MP11SE','B0gEzUaoA','Check the MP11SE price on Amazon'),('Yamaha CP88','B0dn4opYO','Check the CP88 price on Amazon')]:
+    href=f'https://link.amazon/{code}'
+    a=f'<a href="{href}" rel="sponsored nofollow noopener" target="_blank">'
+    k=c.find('<strong>'+name,c.find('id="stage"'))
+    assert k>0,name
+    c=c[:k]+'<strong>'+a+name+'</a>'+c[k+len('<strong>'+name):]
+    e=c.find('</li>',k)
+    c=c[:e]+f'<span class="pz-buy bdp-stage-buy"><a class="pz-btn pz-btn-buy" href="{href}" rel="sponsored nofollow noopener" target="_blank">{txt}</a></span>'+c[e:]
 CSS='''<style>
 .bdp-jump{display:flex;flex-wrap:wrap;gap:8px;margin:1.4em 0}
 .bdp-jump a{padding:7px 13px;border:1px solid var(--line,#d9e2e5);border-radius:999px;font-size:.86rem;font-weight:700;text-decoration:none;color:var(--ink,#15191c);background:var(--surface,#fff)}
@@ -126,6 +137,7 @@ CSS='''<style>
 .bdp-cmp{margin:1.2em 0;border:1px solid var(--line,#d9e2e5);border-radius:14px;overflow:hidden;font-size:.9rem}
 .bdp-cmp-row{display:grid;grid-template-columns:1.7fr .9fr 1.4fr .9fr 1.1fr;gap:10px;align-items:center;padding:12px 14px;border-top:1px solid var(--line,#d9e2e5)}
 .bdp-beg-card,.pz-pick{scroll-margin-top:90px}
+.bdp-stage-buy{display:block;margin:8px 0 6px}
 .bdp-cmp-head{border-top:0;background:var(--teal-soft,#e2eef1);font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .bdp-cmp-name a{font-weight:800}
 .bdp-cmp-name small{display:block;opacity:.75;margin-top:2px}
