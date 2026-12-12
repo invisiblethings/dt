@@ -44,3 +44,6 @@ Built from the live article as of 8 December 2026 (`live-content-2026-12-08.html
 ## Dec 11: Nord Piano 6 and PX-S3100
 - Nord Piano 6: name linked (B0DRDK2HX2, tag pianoers-20 ✓)
 - Casio PX-S3100: linked in the key-action table (B0B5FG7V5Y, tag pianoers-20 ✓). The PX-S1100 in the same cell links to its pick card.
+
+## Dec 12: removed the theme's buy buttons from the key-action table
+The theme adds a "where to buy" column to any table whose first-column names match a pick, or whose rows link to a pick with "#". The brand names (Yamaha, Kawai…) matched, so every row got the same button. Fix: "Key action" is now the first column, and the PX-S1100 link in the table is an absolute URL. Checked with the live theme: no buy column on any table.

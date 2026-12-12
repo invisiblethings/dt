@@ -77,9 +77,9 @@ s,e=fig_span('digital-piano-weighted-key-actions')
 acts=[('Yamaha','GHC (Graded Hammer Compact)','P-145BT, P-225','Entry'),('Yamaha','GrandTouch-S','CLP-835 (plastic keys), CLP-845 (wooden keys)','Step up'),('Yamaha','GrandTouch','CLP-885: the top Clavinova action','Flagship'),
 ('Roland','PHA-4 Standard','FP-10, FP-30X: escapement, Ivory Feel keytops','Entry'),('Roland','PHA-50','FP-90X: wood and plastic hybrid, escapement','Flagship'),
 ('Kawai','Responsive Hammer Lite (RHL)','ES60','Entry'),('Kawai','Responsive Hammer Compact (RHC / RHC II)','ES120, KDP120','Entry'),('Kawai','Responsive Hammer III (RHIII)','ES920, CN301: triple sensor, counterweights, let-off','Step up'),
-('Casio','Smart Scaled Hammer Action','<a href="#casio-px-s1100">PX-S1100</a>, <a href="https://link.amazon/B07BbDaDx" rel="sponsored nofollow noopener" target="_blank">PX-S3100</a>','Entry')]
+('Casio','Smart Scaled Hammer Action','<a href="https://pianoers.com/best-digital-piano/#casio-px-s1100">PX-S1100</a>, <a href="https://link.amazon/B07BbDaDx" rel="sponsored nofollow noopener" target="_blank">PX-S3100</a>','Entry')]
 lvl={'Entry':'bdp-lv-e','Step up':'bdp-lv-s','Flagship':'bdp-lv-f'}
-tb='<div class="pz-table-wrap"><table class="bdp-acts"><thead><tr><th>Brand</th><th>Key action</th><th>In these models</th><th>Level</th></tr></thead><tbody>'+''.join(f'<tr><td>{b}</td><td><strong>{a}</strong></td><td>{m}</td><td><span class="bdp-lv {lvl[l]}">{l}</span></td></tr>' for b,a,m,l in acts)+'</tbody></table></div>'
+tb='<div class="pz-table-wrap"><table class="bdp-acts"><thead><tr><th>Key action</th><th>Brand</th><th>In these models</th><th>Level</th></tr></thead><tbody>'+''.join(f'<tr><td><strong>{a}</strong></td><td>{b}</td><td>{m}</td><td><span class="bdp-lv {lvl[l]}">{l}</span></td></tr>' for b,a,m,l in acts)+'</tbody></table></div>'
 cut(s,e,tb)
 
 # --- 5. weights image -> bars
