@@ -47,3 +47,10 @@ Built from the live article as of 8 December 2026 (`live-content-2026-12-08.html
 
 ## Dec 12: removed the theme's buy buttons from the key-action table
 The theme adds a "where to buy" column to any table whose first-column names match a pick, or whose rows link to a pick with "#". The brand names (Yamaha, Kawai…) matched, so every row got the same button. Fix: "Key action" is now the first column, and the PX-S1100 link in the table is an absolute URL. Checked with the live theme: no buy column on any table.
+
+## Dec 12: applied to the live version (as pasted)
+- Key-action table: "Key action" is the first column and the PX-S1100 link is absolute, so the theme no longer adds buy buttons (checked with the live theme: 0 buy columns)
+- Trust box: removed "in the US, Canada and Europe" (Thomann is gone). "Some buttons are affiliate links (marked below)" → "Buttons to Amazon are affiliate links" (the note it pointed to isn't on the live page)
+- Yamaha P-225 Amazon links: rel="nofollow" → rel="sponsored nofollow", like every other Amazon link
+- KDP120 price note: "Under $2,000 · Mainly sold in North America."
+- Kept your removal of the Amazon Associates paragraph at the end of the page

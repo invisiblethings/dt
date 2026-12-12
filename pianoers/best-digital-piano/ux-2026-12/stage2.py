@@ -120,6 +120,13 @@ for name,code,txt in [('Roland RD-88','B03fuB9wF','Check the RD-88 price on Amaz
 
 NORD='https://link.amazon/B0cLddxTp'
 c=c.replace(' and the Nord Piano 6</strong>',f' and the <a href="{NORD}" rel="sponsored nofollow noopener" target="_blank">Nord Piano 6</a></strong>',1)
+
+# --- 8. Dec 12 fixes on the live version
+c=c.replace('Prices change every week, so I give approximate US price ranges and link to the current price in the US, Canada and Europe.','Prices change every week, so I give approximate US price ranges and link to the current price.')
+c=c.replace('Some buttons are affiliate links (marked below), which never change what I recommend.','Buttons to Amazon are affiliate links, which never change what I recommend.')
+c=c.replace('href="https://link.amazon/B08WTSQ0x" rel="nofollow noopener"','href="https://link.amazon/B08WTSQ0x" rel="sponsored nofollow noopener"')
+c=c.replace('Under $2,000 Mainly sold in North America.','Under $2,000 · Mainly sold in North America.')
+c=re.sub(r'<p><em>Buttons to Amazon are affiliate links:.*?</em></p>\s*','',c,flags=re.S)
 CSS='''<style>
 .bdp-jump{display:flex;flex-wrap:wrap;gap:8px;margin:1.4em 0}
 .bdp-jump a{padding:7px 13px;border:1px solid var(--line,#d9e2e5);border-radius:999px;font-size:.86rem;font-weight:700;text-decoration:none;color:var(--ink,#15191c);background:var(--surface,#fff)}
