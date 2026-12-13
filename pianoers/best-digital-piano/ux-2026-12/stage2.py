@@ -127,6 +127,13 @@ c=c.replace('Some buttons are affiliate links (marked below), which never change
 c=c.replace('href="https://link.amazon/B08WTSQ0x" rel="nofollow noopener"','href="https://link.amazon/B08WTSQ0x" rel="sponsored nofollow noopener"')
 c=c.replace('Under $2,000 Mainly sold in North America.','Under $2,000 · Mainly sold in North America.')
 c=re.sub(r'<p><em>Buttons to Amazon are affiliate links:.*?</em></p>\s*','',c,flags=re.S)
+
+# --- 9. Dec 13: correct Roland FP-10 link and price wording
+c=c.replace('https://link.amazon/B0giERnjS','https://link.amazon/B0669Sidg')
+c=c.replace('(both under $500).','(both around $500).')
+c=c.replace('The Yamaha P-145BT or the Roland FP-10, both under $500.','The Yamaha P-145BT or the Roland FP-10, both around $500.')
+c=c.replace('<a href="#roland-fp-10">Roland FP-10</a><small>Best feel on a budget</small></span><span role="cell" data-l="Price">Under $500</span>','<a href="#roland-fp-10">Roland FP-10</a><small>Best feel on a budget</small></span><span role="cell" data-l="Price">$420–$550</span>')
+c=c.replace('<a href="#yamaha-p-145bt">Yamaha P-145BT</a><small>Beginners</small></span><span role="cell" data-l="Price">Under $500</span>','<a href="#yamaha-p-145bt">Yamaha P-145BT</a><small>Beginners</small></span><span role="cell" data-l="Price">$500–$530</span>')
 CSS='''<style>
 .bdp-jump{display:flex;flex-wrap:wrap;gap:8px;margin:1.4em 0}
 .bdp-jump a{padding:7px 13px;border:1px solid var(--line,#d9e2e5);border-radius:999px;font-size:.86rem;font-weight:700;text-decoration:none;color:var(--ink,#15191c);background:var(--surface,#fff)}

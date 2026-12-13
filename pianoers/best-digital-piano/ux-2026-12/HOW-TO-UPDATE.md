@@ -54,3 +54,9 @@ The theme adds a "where to buy" column to any table whose first-column names mat
 - Yamaha P-225 Amazon links: rel="nofollow" → rel="sponsored nofollow", like every other Amazon link
 - KDP120 price note: "Under $2,000 · Mainly sold in North America."
 - Kept your removal of the Amazon Associates paragraph at the end of the page
+
+## Dec 13: Roland FP-10 link and prices
+- FP-10 links (comparison list and beginner card) → https://link.amazon/B0669Sidg (Amazon B07MH391ZF, the standard black FP-10, tag pianoers-20). The old link went to a different listing (B08XN5GLWY).
+- Comparison prices: FP-10 "Under $500" → "$420–$550" ($419.99 on sale, $549.99 list). P-145BT "Under $500" → "$500–$530"
+- Quick answer and FAQ: "both under $500" → "both around $500"
+- Tested with the live theme: no JS errors, no table buy columns, 2 FP-10 links
