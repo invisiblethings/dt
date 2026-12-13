@@ -1,0 +1,26 @@
+BEST BEGINNER PIANOS: TEXT EDITS IN THE GHOST EDITOR
+(This is the normal text between the HTML cards. Find each with Ctrl/Cmd+F and retype it.)
+
+ 1. P-145BT section:   Just 24 lbs                      ->  Just 24.5 lb
+ 2. Alesis section:    23 lbs                           ->  23.2 lb
+ 3. Kawai ES60:        24 lbs                           ->  24.3 lb
+ 4. Kawai ES60:        At just 24 lbs, it's also        ->  At just 24.3 lb, it's also
+ 5. Roland FP-10:      (which costs about $150 more)    ->  (which usually costs $100 to $250 more)
+ 6. Roland FP-10:      28 lbs                           ->  27.8 lb
+ 7. Korg B2:           25 lbs                           ->  25.1 lb
+ 8. Roland FP-30X:     33 lbs                           ->  32.6 lb
+ 9. Roland FP-30X:     It's also 33 lbs                 ->  It's also 32.6 lb
+10. Casio PX-S1100:    25 lbs                           ->  24.7 lb
+11. Casiotone CT-S1:   weighs about 10 lbs.             ->  weighs about 10 lb.
+
+
+POST SETTINGS (gear icon)
+
+Excerpt, Meta data > Description, X card and Facebook card description (wherever it is filled in).
+Paste these:
+
+Meta description:
+I tested every major beginner keyboard piano in 2026. Here are my 7 picks from $350 to $730, with specs, pros, cons, and honest opinions on each.
+
+Excerpt / Facebook / X description:
+Best beginner keyboard pianos of 2026, picked by a piano teacher since 2001: 7 weighted 88-key digital pianos from $350 to $730. Find the one for you.
