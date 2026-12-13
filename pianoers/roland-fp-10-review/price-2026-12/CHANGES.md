@@ -9,3 +9,4 @@ Base: the live article content as of 13 Dec (`live-content-2026-12-13.html`). Re
 - Not changed: the post title and meta ("Best Key Feel Under $500?"), and the "about $500" wording. Tell me if you want the title changed too.
 - Code injection: the FAQ schema had the same "$150 to $200" answer. Paste the new `code-injection-header.html` (Post header) so the schema matches the page.
 - Tested with the live theme: no JS errors, no table buy columns. The top box and sticky bar read "Best key feel at the price · $549.99 list, often on sale".
+- Spec box weight "27 lb 13 oz" → "27.8 lb", the format used on every other page.

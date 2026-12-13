@@ -134,6 +134,12 @@ c=c.replace('(both under $500).','(both around $500).')
 c=c.replace('The Yamaha P-145BT or the Roland FP-10, both under $500.','The Yamaha P-145BT or the Roland FP-10, both around $500.')
 c=c.replace('<a href="#roland-fp-10">Roland FP-10</a><small>Best feel on a budget</small></span><span role="cell" data-l="Price">Under $500</span>','<a href="#roland-fp-10">Roland FP-10</a><small>Best feel on a budget</small></span><span role="cell" data-l="Price">$420–$550</span>')
 c=c.replace('<a href="#yamaha-p-145bt">Yamaha P-145BT</a><small>Beginners</small></span><span role="cell" data-l="Price">Under $500</span>','<a href="#yamaha-p-145bt">Yamaha P-145BT</a><small>Beginners</small></span><span role="cell" data-l="Price">$500–$530</span>')
+
+# --- 10. Dec 13: one Amazon link per piano across the site, ES60 price as on Best Beginner Pianos
+c=c.replace('https://link.amazon/B0fJSoW3q','https://link.amazon/B03YWGgFD')
+c=c.replace('https://link.amazon/B01zO1iLv','https://link.amazon/B0iYSOiJW')
+c=c.replace('https://link.amazon/B08qh5Q8f','https://amzn.to/4fE3MKP')
+c=c.replace('<a href="#kawai-es60">Kawai ES60</a><small>Best sound on a budget</small></span><span role="cell" data-l="Price">Around $500</span>','<a href="#kawai-es60">Kawai ES60</a><small>Best sound on a budget</small></span><span role="cell" data-l="Price">$450–$550</span>')
 CSS='''<style>
 .bdp-jump{display:flex;flex-wrap:wrap;gap:8px;margin:1.4em 0}
 .bdp-jump a{padding:7px 13px;border:1px solid var(--line,#d9e2e5);border-radius:999px;font-size:.86rem;font-weight:700;text-decoration:none;color:var(--ink,#15191c);background:var(--surface,#fff)}
