@@ -11,6 +11,17 @@
     var cfg = window.PZ || {};
     var content = document.querySelector('.pz-content');
 
+    /* Piano Finder: its script (assets/js/finder.js, next to this file) loads only on pages that have one. */
+    (function () {
+        if (!document.querySelector('[data-piano-finder]')) return;
+        var me = document.currentScript || document.querySelector('script[src*="/js/main.js"]');
+        if (!me) return;
+        var s = document.createElement('script');
+        s.src = me.src.replace('/js/main.js', '/js/finder.js');
+        s.defer = true;
+        document.head.appendChild(s);
+    })();
+
     function storageGet(key) { try { return window.sessionStorage.getItem(key); } catch (e) { return null; } }
     function storageSet(key, value) { try { window.sessionStorage.setItem(key, value); } catch (e) { /* private mode */ } }
     function text(el) { return el ? el.textContent.replace(/\s+/g, ' ').trim() : ''; }
