@@ -17,7 +17,7 @@
         var me = document.currentScript || document.querySelector('script[src*="/js/main.js"]');
         if (!me) return;
         var s = document.createElement('script');
-        s.src = me.src.replace('/js/main.js', '/js/finder.js');
+        s.src = me.src.replace(/\/js\/main\.js(\?.*)?$/, '/js/finder.js?h=' + __FINDER_HASH__);
         s.defer = true;
         document.head.appendChild(s);
     })();
