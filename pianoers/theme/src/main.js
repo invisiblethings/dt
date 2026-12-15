@@ -11,6 +11,15 @@
     var cfg = window.PZ || {};
     var content = document.querySelector('.pz-content');
 
+    /* Printables: count PDF downloads in Tag Manager. */
+    document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href*="/assets/printables/pdf/"]');
+        if (!a) return;
+        try {
+            (window.dataLayer = window.dataLayer || []).push({ event: 'printable_download', file: a.getAttribute('href').split('/').pop().split('?')[0] });
+        } catch (err) { /* ignore */ }
+    });
+
     /* Piano Finder: its script (assets/js/finder.js, next to this file) loads only on pages that have one. */
     (function () {
         if (!document.querySelector('[data-piano-finder]')) return;
