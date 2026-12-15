@@ -142,8 +142,6 @@ HOME = '''{{!< default}}
     </div>
 </section>
 
-{{> "home-deals"}}
-
 <section class="pz-wrap pz-home-section pz-paths" aria-labelledby="pz-paths-h">
     <div class="pz-section-head"><div><h2 id="pz-paths-h" class="pz-section-title">Where are you on your piano journey?</h2><p class="pz-section-dek">Pick where you are today, and start with the three guides that matter most.</p></div></div>
     <div class="pz-path-tabs" role="tablist" aria-label="Choose your starting point">TABS</div>

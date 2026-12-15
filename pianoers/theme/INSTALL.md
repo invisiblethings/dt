@@ -178,6 +178,7 @@ Real-visitor numbers (Core Web Vitals) appear in Search Console about four weeks
 
 ## Changelog
 
+- **1.10.3** (15 Dec 2026). Removed the "Holiday piano deals" block from the homepage, along with its setting (Show seasonal banner) and styles. The Holiday Piano Deals article itself is unchanged.
 - **1.10.2** (15 Dec 2026). The "Try the Piano Finder" box now shows its button in amber (it showed as plain text). Boxes already in articles update by themselves.
 - **1.10.1** (15 Dec 2026). Fix: browsers that had visited the Piano Finder before kept showing the old finder, because its script address didn't change. The script address now includes a fingerprint of the file (`finder.js?h=...`, added by `build.sh`), so every update reaches every visitor at once.
 - **1.10.0** (15 Dec 2026). Piano Finder redesign. New page template `page-piano-finder.hbs` (Ghost uses it automatically for the page with the URL `piano-finder`): a dark stage hero with an animated keyboard, the finder card, then the page content. The finder has a six-key progress keyboard, icon answer tiles, 1–6 keyboard shortcuts, optional piano sounds (off by default), a spotlight result with rating bars, a setup-cost receipt and a banner on shared results. The header button and the homepage "Find your piano" buttons now go to `/piano-finder/` (a header button still set to `/best-beginner-pianos/#finder` is redirected there automatically).
