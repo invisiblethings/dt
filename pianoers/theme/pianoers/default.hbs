@@ -46,7 +46,7 @@
                     {{/unless}}
                 {{/if}}
                 {{#if @custom.header_button_text}}
-                    <a class="pz-btn pz-btn-buy pz-head-cta" href="{{@custom.header_button_url}}">{{@custom.header_button_text}}</a>
+                    <a class="pz-btn pz-btn-buy pz-head-cta" href="{{#match @custom.header_button_url "/best-beginner-pianos/#finder"}}/piano-finder/{{else}}{{@custom.header_button_url}}{{/match}}">{{@custom.header_button_text}}</a>
                 {{/if}}
             </div>
         </div>

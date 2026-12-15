@@ -1,32 +1,28 @@
-# Piano Finder: how to publish it
+# Piano Finder: how to publish the redesign
 
-## 1. Upload the theme (1.9.0)
-Ghost Admin → Settings → Design → Change theme → Upload theme → `pianoers.zip` → Activate.
-Nothing changes on existing pages. The finder only appears where you paste it (step 2).
+## 1. Upload the theme (1.10.0)
+Settings → Design & branding → Change theme → Upload theme → `pianoers.zip` → Overwrite → Activate.
 
-## 2. Create the page
-1. Ghost Admin → Pages → New page.
-2. Title: **Piano Finder**
-3. URL (Page settings → Page URL): `piano-finder`
-4. Add an **HTML card** and paste everything from `paste/html-card.html`.
-5. Page settings → **Meta data**:
-   - Meta title: `Piano Finder: Which Digital Piano Should You Buy? (Teacher's Quiz)`
-   - Meta description: `Answer six quick questions and a piano teacher's quiz matches you with one digital piano, two alternatives and the full setup cost. Free, no sign-up.`
-6. Page settings → **Code injection → Page header**: paste everything from `paste/code-injection-page-header.html`.
-7. Author: Katarina. Publish.
+This does three things by itself:
+- The `/piano-finder/` page gets its new design. Ghost picks the new page template automatically because of the page URL.
+- The **Find your piano** button in the header now goes to `/piano-finder/`.
+- The homepage **Find your piano in 1 minute** button and the **Piano finder** tool card now go to `/piano-finder/`.
 
-## 3. Link to it (optional, you choose where)
-`paste/cta-snippet.html` is a small "Try the Piano Finder" box. Paste it as an HTML card wherever you want it. Good places:
-- Best Beginner Pianos: in place of the old "Find your piano in two taps" card, or just below it.
-- Best Digital Pianos: after the comparison table.
-- The end of each piano review.
+## 2. Update the page (Pages → Piano Finder)
+1. **Replace the HTML card.** Select all of its contents, delete them, and paste everything from `paste/html-card.html`. The finder itself is now part of the template, so the card holds only the guide and the FAQ.
+2. **Featured image.** Click "Add feature image" (above the title) and upload `images/piano-finder-featured.jpg`. Alt text: `Piano Finder: six questions, one digital piano that fits you`.
+3. **Settings → Facebook card**: upload `images/piano-finder-social.jpg`.
+4. **Settings → X card**: upload `images/piano-finder-social.jpg`.
+5. **Settings → Excerpt** (optional): leave it empty to use the built-in subtitle.
+6. Click **Update**.
 
-Navigation: Settings → Navigation → add `Piano Finder` → `/piano-finder/`.
+The code injection (schema), title, meta description and URL stay as they are.
 
-## 4. Check after publishing
-- Open `/piano-finder/` on your phone, answer the questions and check that the result appears.
-- Click "Copy link" and open the link in a private window. The same result should load.
-- Google Rich Results Test on the page URL: FAQ and WebApplication should be found.
+## 3. Check
+- Open `/piano-finder/` on your phone and on a computer, answer the questions, tap "Copy link" and open the link in a private window.
+- Click "Find your piano" in the header; it should open the Piano Finder.
+- Facebook Sharing Debugger (developers.facebook.com/tools/debug): paste the page URL and click "Scrape Again" so Facebook shows the new image.
 
-## Changing pianos, prices or ratings later
-The piano list lives in the theme at `src/finder/pianos.json`. After changing it, run `sh build.sh` and upload the new `pianoers.zip`.
+## Optional
+- `paste/cta-snippet.html` is a "Try the Piano Finder" box you can paste as an HTML card into any article.
+- To change pianos, prices or ratings later: edit `src/finder/pianos.json` in the theme, run `sh build.sh`, upload the new `pianoers.zip`.

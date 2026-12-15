@@ -16,8 +16,9 @@ FAQ = [
   "Pick a portable if you need to move it, have little space or want the most piano for the money. Pick a console if it will stay in one room and you want it to look like furniture, with a built-in stand and three pedals."),
 ]
 def faq_html():
-    out=['<h2 id="faq">Piano Finder FAQ</h2>']
-    for q,a in FAQ: out.append(f'<h3>{html.escape(q)}</h3>\n<p>{html.escape(a)}</p>')
+    out=['<h2 id="faq">Piano Finder FAQ</h2>','<div class="pz-pf-faq">']
+    for i,(q,a) in enumerate(FAQ): out.append(f'<details{" open" if i==0 else ""}><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>')
+    out.append('</div>')
     return '\n'.join(out)
 
 TABLE = [
@@ -30,17 +31,9 @@ TABLE = [
  ("Tight budget", "88 weighted keys and a sustain pedal, nothing else", "Under $450"),
 ]
 def table_html():
-    rows=''.join(f'<tr><td>{a}</td><td>{b}</td><td>{c}</td></tr>' for a,b,c in TABLE)
-    return ('<table class="pz-pf-guide"><thead><tr><th>Your situation</th><th>What to look for</th><th>Typical budget</th></tr></thead>'
-            f'<tbody>{rows}</tbody></table>')
+    return '<ul class="pz-pf-sits">' + ''.join(f'<li><b>{a}</b><span>{b}</span><em>{c}</em></li>' for a,b,c in TABLE) + '</ul>'
 
-card = f'''<p><strong>Not sure which digital piano to buy?</strong> Answer six quick questions and I'll match you with one piano from my shortlist, plus two alternatives, the full setup cost and a learning app that fits. It takes about a minute, and there's no sign-up.</p>
-
-<div class="pz-pf" data-piano-finder>
-<p class="pz-pf-noscript">The Piano Finder needs JavaScript. You can still use my <a href="/best-beginner-pianos/">best beginner pianos</a> and <a href="/best-digital-piano/">best digital pianos</a> guides.</p>
-</div>
-
-<h2 id="how-it-works">How the Piano Finder works</h2>
+card = f'''<h2 id="how-it-works">How the Piano Finder works</h2>
 <p>I've taught piano since 2001, and these are the same questions I ask students before they buy. Every piano in the finder is one I recommend on this site. Each has ratings for key feel, sound, speakers, quiet practice, weight, looks, apps and room to grow. Your answers decide which of those matter most, and the finder only picks a piano that fits your budget and level.</p>
 <p>The finder doesn't pick by price or commission. If nothing fits your budget, it tells you so and shows the closest choice.</p>
 
