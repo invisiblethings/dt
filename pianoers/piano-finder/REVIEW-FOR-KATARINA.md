@@ -10,7 +10,7 @@ feel = key action · sound = piano tone · speakers = built-in speakers · quiet
 
 | Piano | Price shown | feel | sound | speakers | quiet | light | furniture | apps | grow |
 |---|---|---|---|---|---|---|---|---|---|
-| Yamaha P-145BT | $529.99 list, often on sale | 3 | 3 | 3 | 4 | 5 | 2 | 3 | 2 |
+| Yamaha P-145BT | $529.99 list, often on sale | 4 | 3 | 3 | 4 | 5 | 2 | 4 | 3 |
 | Roland FP-10 | $549.99 list, often on sale | 5 | 3 | 2 | 3 | 4 | 2 | 4 | 3 |
 | Kawai ES60 | about $450–$550 | 3 | 5 | 3 | 3 | 5 | 2 | 2 | 3 |
 | Alesis Recital Pro MKII | about $350 | 2 | 2 | 3 | 2 | 5 | 1 | 2 | 1 |
@@ -31,10 +31,9 @@ feel = key action · sound = piano tone · speakers = built-in speakers · quiet
 | Yamaha CP88 | about $2,800–$2,900 | 5 | 5 | 0 | 3 | 2 | 0 | 2 | 5 |
 | Nord Piano 6 | about $4,000 | 4 | 5 | 0 | 3 | 2 | 0 | 2 | 5 |
 
-### One thing to decide
-The Yamaha P-145BT is pick #1 on Best Beginner Pianos, but with these ratings the finder recommends it far less often than the Roland FP-10 or Kawai ES60. At the same price, the FP-10 has better keys and the ES60 has better sound.
-In the 25 sample buyers in section 3, the P-145BT wins only for the tiny-apartment buyer.
-If you think it should come up more often, raise its feel or sound rating. If the ratings are right, the finder is simply being honest.
+### Yamaha P-145BT
+Raised so it wins more often, as in Best Beginner Pianos: feel 3 → 4, apps 3 → 4, grow 2 → 3.
+Between $450 and $650 it now wins for apps, quiet practice, light and slim, and most apartment buyers. The Roland FP-10 still wins key feel, and the Kawai ES60 still wins sound.
 
 ## 2. Text for each piano
 Texts marked **QUOTE** are shown in quotation marks with your name. Every quote is copied word for word from the site.
@@ -262,20 +261,20 @@ Texts marked **My take** are shown without quotation marks. Please approve or re
 | Buyer | Best match | Alternatives | Note shown |
 |---|---|---|---|
 | Adult beginner, small budget, apartment | **Alesis Recital Pro MKII** | Worth stretching for: Roland FP-10 · Also a great fit: Yamaha P-45 |  |
-| Adult beginner, $500ish, wants real feel | **Roland FP-10** | Worth stretching for: Roland FP-30X · Also a great fit: Kawai ES60 |  |
+| Adult beginner, $500ish, wants real feel | **Roland FP-10** | Worth stretching for: Roland FP-30X · Also a great fit: Yamaha P-145BT |  |
 | Adult beginner, best sound | **Kawai ES60** | Worth stretching for: Roland FP-30X · Also a great fit: Roland FP-10 |  |
-| Adult beginner, learning with an app | **Roland FP-10** | Worth stretching for: Roland FP-30X · Also a great fit: Yamaha P-145BT |  |
+| Adult beginner, learning with an app | **Yamaha P-145BT** | Worth stretching for: Roland FP-30X · Also a great fit: Roland FP-10 |  |
 | Adult beginner, tiny apartment, neighbors | **Yamaha P-145BT** | Worth stretching for: Yamaha P-225 · Also a great fit: Roland FP-10 |  |
 | Beginner who wants to stretch to $1,000 | **Roland FP-30X** | Spend less: Roland FP-10 · Also a great fit: Kawai ES120 |  |
 | Beginner, wants it to look like furniture | **Kawai KDP120** | Also a great fit: Roland FP-30X · Also a great fit: Kawai ES120 |  |
 | Parent, child 7, tight budget | **Alesis Recital Pro MKII** | Worth stretching for: Roland FP-10 · Also a great fit: Yamaha P-45 |  |
-| Parent, child starting lessons | **Roland FP-10** | Worth stretching for: Roland FP-30X · Also a great fit: Kawai ES60 |  |
-| Parent, child, Simply Piano | **Roland FP-10** | Worth stretching for: Roland FP-30X · Also a great fit: Yamaha P-145BT |  |
+| Parent, child starting lessons | **Roland FP-10** | Worth stretching for: Roland FP-30X · Also a great fit: Yamaha P-145BT |  |
+| Parent, child, Simply Piano | **Yamaha P-145BT** | Worth stretching for: Roland FP-30X · Also a great fit: Roland FP-10 |  |
 | Parent, family piano for the living room | **Kawai KDP120** | Spend less: Roland FP-30X · Also a great fit: Kawai ES120 |  |
-| Parent, not sure on budget | **Roland FP-10** | Worth stretching for: Roland FP-30X · Also a great fit: Kawai ES60 |  |
-| Returning adult, $650 | **Roland FP-10** | Worth stretching for: Roland FP-30X · Also a great fit: Kawai ES60 |  |
-| Returning adult, $1,000, apartment | **Roland FP-30X** | Spend less: Roland FP-10 · Also a great fit: Kawai ES120 |  |
-| Returning adult, moves between homes | **Casio PX-S1100** | Spend less: Yamaha P-145BT · Also a great fit: Kawai ES120 |  |
+| Parent, not sure on budget | **Roland FP-10** | Worth stretching for: Roland FP-30X · Also a great fit: Yamaha P-145BT |  |
+| Returning adult, $650 | **Roland FP-10** | Worth stretching for: Roland FP-30X · Also a great fit: Yamaha P-145BT |  |
+| Returning adult, $1,000, apartment | **Roland FP-30X** | Spend less: Yamaha P-145BT · Also a great fit: Roland FP-10 |  |
+| Returning adult, moves between homes | **Yamaha P-145BT** | Also a great fit: Casio PX-S1100 · Also a great fit: Kawai ES120 |  |
 | Returning adult, $2,500, home | **Kawai KDP120** | Better sound: Kawai ES920 · Spend less: Roland FP-30X |  |
 | Intermediate student, $1,000 | **Roland FP-30X** | Also a great fit: Kawai ES120 · Also a great fit: Casio PX-S1100 |  |
 | Intermediate, $2,500, apartment | **Kawai ES920** | Spend less: Roland FP-30X · Worth stretching for: Yamaha CLP-835 |  |

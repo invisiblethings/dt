@@ -24,14 +24,14 @@
         "returning"
       ],
       "r": {
-        "feel": 3,
+        "feel": 4,
         "sound": 3,
         "speakers": 3,
         "quiet": 4,
         "light": 5,
         "furniture": 2,
-        "apps": 3,
-        "grow": 2
+        "apps": 4,
+        "grow": 3
       },
       "why": {
         "feel": "Yamaha's GHC keys are properly weighted and graded, heavier in the bass like a real piano.",
@@ -248,8 +248,8 @@
       "max": 800,
       "img": "https://pianoers.com/content/images/size/w600/format/webp/2025/05/Korg-B2-Reviewed.jpg",
       "review": "/best-beginner-pianos/#5-korg-b2",
-      "buy": "https://www.korg.com/us/products/digitalpianos/b2_plus/",
-      "store": "Korg",
+      "buy": "https://link.amazon/B0fpExnUS",
+      "store": "Amazon",
       "action": "NH (Natural Weighted Hammer Action)",
       "poly": 120,
       "bt": "none",

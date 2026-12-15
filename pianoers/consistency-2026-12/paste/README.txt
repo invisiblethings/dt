@@ -30,3 +30,5 @@ Every file was tested in your live theme (desktop and phone): no errors, no extr
 5-yamaha-p-145-review    https://pianoers.com/yamaha-p-145-review/
    html-card.html                     replace the post's HTML card
    code-injection-post-header.html    paste into Post header (it's empty on the live page now)
+   yamaha-p-145-vs-p-145bt-v2.webp    upload this image FIRST (any image card, then delete the card);
+                                      the HTML card already points to it. Depth is now 10.6" (P-45: 11.6").

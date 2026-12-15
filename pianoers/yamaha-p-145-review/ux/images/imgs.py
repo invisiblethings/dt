@@ -15,7 +15,7 @@ body=f'''<div style="display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,
 <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px">{tiles}</div></div>'''
 imgs['yamaha-p-145-specs-at-a-glance']=(820,page(820,'Specs','Yamaha P-145 specs at a glance',body,'Runs on the included AC adaptor. No battery option.'))
 
-same=['88 weighted GHC keys','CFIIIS grand piano sound','2&#215;7 W speakers','64-note polyphony','24.5 lb, 10.7&#8243; deep','USB audio + MIDI']
+same=['88 weighted GHC keys','CFIIIS grand piano sound','2&#215;7 W speakers','64-note polyphony','24.5 lb, 10.6&#8243; deep','USB audio + MIDI']
 rows=''.join(f'<tr><td style="padding:11px 16px;border-top:1px solid {LINE};font-size:19px;font-weight:700">{x}</td><td style="padding:11px 16px;border-top:1px solid {LINE};text-align:center">{ic(1,26)}</td><td style="padding:11px 16px;border-top:1px solid {LINE};text-align:center">{ic(1,26)}</td></tr>' for x in same)
 rows+=f'<tr style="background:#fff3d1"><td style="padding:14px 16px;font-size:21px;font-weight:800">Bluetooth audio from your phone</td><td style="padding:14px 16px;text-align:center">{ic(0,30)}</td><td style="padding:14px 16px;text-align:center">{ic(1,30)}</td></tr>'
 th=f'style="padding:14px 16px;font-size:22px;font-weight:800;text-align:center"'
