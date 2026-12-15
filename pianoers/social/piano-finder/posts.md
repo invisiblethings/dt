@@ -1,12 +1,13 @@
-# Piano Finder: Facebook and Instagram posts
+# Piano Finder: Facebook and X posts
 
 Link: https://pianoers.com/piano-finder/
 
 | File | Size | Use |
 |---|---|---|
-| `piano-finder-facebook-post.jpg` | 1080×1350 | Facebook launch post |
-| `ig-1-cover.jpg` … `ig-6-cta.jpg` | 1080×1350 | Instagram carousel (post in this order) |
-| `ig-story.jpg` | 1080×1920 | Instagram Story, with a link sticker |
+| `piano-finder-facebook-post.jpg` | 1080×1350 | Facebook 1 (launch) |
+| `facebook-examples.jpg` | 1080×1350 | Facebook 2 |
+| `facebook-setup-cost.jpg` | 1080×1350 | Facebook 3 |
+| `piano-finder-x-post.jpg` | 1600×900 | X 1 (launch) |
 
 Every example in the images is a real Piano Finder result for those answers.
 
@@ -38,9 +39,9 @@ Try it and tell me in the comments which piano you got 👇
 
 ---
 
-## Facebook 2: conversation post (no link in the post)
+## Facebook 2: conversation post (link in the first comment)
 
-Post 3–5 days after the launch. Image: `ig-3-examples.jpg`, or no image.
+Post 3–5 days after the launch. Image: `facebook-examples.jpg`
 
 Tell me 3 things and I'll tell you which digital piano I'd buy 👇
 
@@ -53,13 +54,11 @@ I'll reply to as many as I can.
 **First comment (post it yourself right away):**
 Want an instant answer? My free Piano Finder asks the same questions and gives you a match in about a minute: https://pianoers.com/piano-finder/
 
-*Keeping the link in a comment usually helps the post reach more people.*
-
 ---
 
-## Facebook 3: share-your-result post (no link in the post)
+## Facebook 3: true-cost post (link in the first comment)
 
-Post about a week after the launch. Image: `ig-5-cost.jpg`
+Post about a week after the launch. Image: `facebook-setup-cost.jpg`
 
 The price on the box isn't what a digital piano really costs 💸
 
@@ -70,53 +69,55 @@ My Piano Finder adds this up for you, along with the piano that fits your budget
 **First comment:**
 Here's the Piano Finder (free, about a minute): https://pianoers.com/piano-finder/
 
----
-
-## Instagram: carousel post
-
-Images in order: `ig-1-cover.jpg`, `ig-2-questions.jpg`, `ig-3-examples.jpg`, `ig-4-result.jpg`, `ig-5-cost.jpg`, `ig-6-cta.jpg`
-
-**Caption:**
-
-Which digital piano should you buy? 🎹 Swipe →
-
-"Which piano should I get?" is the question I'm asked most. My answer is always 6 questions: who it's for, your budget, where it will live, what matters most, how you'll learn, and whether you need a stand and bench.
-
-So I built them into a free Piano Finder. You get one piano from my shortlist, two alternatives, the honest trade-offs and the full setup cost. About a minute, no sign-up.
-
-🔗 Link in bio → Piano Finder
-
-Save this for when you're ready to buy, and send it to a friend who's been "thinking about a keyboard" for months 😉
-
-.
-.
-#digitalpiano #pianoteacher #learnpiano #pianobeginner #pianolessons #adultpianist #pianopractice #pianolife #yamahap145 #rolandfp10 #rolandfp30x #pianoforbeginners
-
-**Alt text** (add under Advanced settings → Accessibility, one per slide):
-1. "Which digital piano should you buy? 6 questions, about a minute, one piano that fits you."
-2. "The 6 questions: who is the piano for, budget, where it will live, what matters most, how you'll learn, stand and bench."
-3. "Three answers, three pianos: Yamaha P-145BT, Roland FP-10 and Roland FP-30X."
-4. "Example result: Yamaha P-145BT with the reasons it fits and its ratings for apps and quiet practice."
-5. "Example setup cost: piano, stand, bench and headphones, about $610 to $790 in total."
-6. "Find your piano in 1 minute. Free, no sign-up. Link in bio: pianoers.com/piano-finder"
-
-**Before posting:** put `https://pianoers.com/piano-finder/` in your bio link (or add it to your link page) and keep it there for at least two weeks.
+*Keeping the link in a comment usually helps a Facebook post reach more people.*
 
 ---
 
-## Instagram: Story
+## X 1: launch post
 
-Image: `ig-story.jpg`
+Image: `piano-finder-x-post.jpg`
 
-1. Upload the image as a Story.
-2. Tap the sticker icon → **Link** → paste `https://pianoers.com/piano-finder/` → set the sticker text to **Find my piano**.
-3. Drag the sticker over the dashed box so it covers it completely.
-4. Optional second Story: share the carousel post to your Story with the text "New free tool 👆".
-5. Add both to a Highlight called **Piano Finder** so it stays on your profile.
+```
+Which digital piano should YOU buy? 🎹
+
+I turned the 6 questions I ask my students into a free Piano Finder: one match, two alternatives and the full setup cost. About a minute, no sign-up.
+
+https://pianoers.com/piano-finder/
+
+#DigitalPiano #LearnPiano
+```
+
+## X 2: examples (2–3 days later, no image)
+
+```
+Same 6 questions, three different pianos:
+
+🟡 Adult beginner, small apartment → Yamaha P-145BT
+🟡 Child starting lessons → Roland FP-10
+🟡 Coming back, up to $1,000 → Roland FP-30X
+
+There's no single "best" piano. Find yours:
+https://pianoers.com/piano-finder/
+```
+
+## X 3: true cost (about a week later, no image)
+
+```
+A $530 digital piano isn't a $530 purchase.
+
++ stand $30–60
++ bench $40–100
++ headphones $40–100
+
+≈ $610–790 for the full setup 💸
+
+My free Piano Finder adds it up for you, with the piano that fits your budget:
+https://pianoers.com/piano-finder/
+```
 
 ---
 
 ## Tips
-- **Reply to every comment in the first hour.** It's the biggest boost to reach on both platforms.
-- On Facebook, if someone asks "which one for me?", answer briefly, then add: "The Piano Finder will give you the full breakdown" with the link.
-- Don't post the same image on Facebook and Instagram on the same day. Space them a day or two apart.
+- **Reply to every comment in the first hour.** It's the biggest boost to reach.
+- On Facebook, if someone asks "which one for me?", answer briefly, then add the Piano Finder link.
+- On X, pin X 1 to your profile for the first two weeks.

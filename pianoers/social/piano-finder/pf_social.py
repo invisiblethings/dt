@@ -41,6 +41,7 @@ h2{{font-weight:800;letter-spacing:-.03em;line-height:1.02;color:#fff;font-size:
 .arrow{{display:flex;align-items:center;gap:16px;margin-top:16px;font-size:42px;font-weight:800;letter-spacing:-.02em}}
 .arrow b{{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:#f6b31e;color:#1b1400;font-size:30px}}
 .big .per{{padding:28px 34px}} .big .chips span{{font-size:28px;padding:10px 18px}} .big .arrow{{font-size:58px;margin-top:22px}} .big .arrow b{{width:62px;height:62px;font-size:36px}}
+.xw .chips span{{font-size:22px;padding:7px 14px}} .xw .arrow{{font-size:40px}}
 .bar{{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;height:30px}} .bar i{{background:#2e6475;border-radius:3px 3px 7px 7px}} .bar i.off{{background:#eef2f3;border:1.5px solid #d9e2e5}}
 .lab{{font-size:26px;font-weight:700;margin:20px 0 10px}}
 .chk{{display:flex;gap:18px;align-items:flex-start;font-family:L;font-size:30px;line-height:1.38;color:#15191c;margin-top:18px}}
@@ -68,38 +69,13 @@ S['piano-finder-facebook-post']=(W,H,
  '<div style="position:absolute;left:80px;right:80px;bottom:160px;display:flex;justify-content:space-between;align-items:center"><span style="font-weight:800;letter-spacing:.18em;color:#86c6d6;font-size:26px">PIANOERS.COM</span><span class="btn" style="font-size:34px;padding:20px 34px">Try the Piano Finder →</span></div>'
  +keyboard(W,120,2))
 # --- Instagram carousel
-S['ig-1-cover']=(W,H,
- '<span class="pill">Free Piano Finder</span>'
- '<h1 style="font-size:150px;margin-top:60px">Which<br>digital piano<br>should <em>you</em><br>buy?</h1>'
- '<p class="sub" style="font-size:44px;margin-top:44px">6 questions. About a minute.<br>One piano that fits you.</p>'
- '<div style="position:absolute;right:80px;bottom:204px;font-size:34px;font-weight:800;color:#f6b31e">Swipe →</div>'
- +foot(None,210)+keyboard(W,150,2))
-S['ig-2-questions']=(W,H,
- '<span class="eye"><i></i>How it works</span>'
- '<h2 style="margin-top:36px">The 6 questions I ask<br>every student before<br>they buy</h2>'
- '<div style="display:grid;gap:14px;margin-top:40px">'+''.join(f'<div class="qrow"><span class="key">{"CDEFGA"[i]}</span>{q}</div>' for i,q in enumerate(QS))+'</div>'
- +foot('2/6',70))
-S['ig-3-examples']=(W,H,
+S['facebook-examples']=(W,H,
  '<span class="eye"><i></i>Real results</span>'
  '<h2 style="margin-top:36px">Same 6 questions.<br>Three different pianos.</h2>'
  '<div style="margin-top:40px">'+persona_cards(22,True)+'</div>'
  '<p class="sub" style="font-size:30px;margin-top:40px">There\'s no single "best" piano. There\'s the best one for you.</p>'
- +foot('3/6',70))
-S['ig-4-result']=(W,H,
- '<span class="eye"><i></i>What you get</span>'
- '<h2 style="margin-top:36px">A match, and<br>why it fits you</h2>'
- '<div class="card" style="margin-top:44px;overflow:hidden">'
- '<div style="padding:34px 40px 20px;background:radial-gradient(70% 90% at 30% 50%,rgb(246 179 30/.35),transparent 70%),linear-gradient(160deg,#10181b,#1b2a30);display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center">'
- f'<img src="{CUT}" style="width:100%;filter:drop-shadow(0 20px 20px rgb(0 0 0/.5))">'
- '<div><span class="pill" style="font-size:20px">Your best match</span><div style="color:#fff;font-weight:800;font-size:44px;letter-spacing:-.02em;margin-top:14px;line-height:1;white-space:nowrap">Yamaha P-145BT</div><div style="font:500 24px M;color:#c4d3d8;margin-top:12px">$529.99 list</div></div></div>'
- '<div style="padding:16px 40px 36px">'
- '<div class="chk"><b>✓</b>Bluetooth audio streams songs and lessons through its speakers.</div>'
- '<div class="chk"><b>✓</b>Quieter keys that neighbors and housemates notice.</div>'
- '<div class="chk"><b>✓</b>24.5 lb and under 11 inches deep: fits almost anywhere.</div>'
- '<div class="lab">Bluetooth &amp; apps</div>'+bars(4)+'<div class="lab">Quiet practice</div>'+bars(4)+'</div></div>'
- '<p class="sub" style="font-size:26px;margin-top:22px">Answers: adult beginner · $450–$650 · small apartment · apps + quiet</p>'
- +foot('4/6',60))
-S['ig-5-cost']=(W,H,
+ +foot(None,70))
+S['facebook-setup-cost']=(W,H,
  '<span class="eye"><i></i>No surprises</span>'
  '<h2 style="margin-top:36px">It adds up the<br>full setup cost too</h2>'
  '<div class="card" style="margin-top:50px;padding:40px 48px;background:#f3f6f7;border:3px dashed #c9d3d7">'
@@ -108,22 +84,14 @@ S['ig-5-cost']=(W,H,
  '<li><span>Adjustable piano bench</span><span>$40–$100</span></li><li><span>Closed-back headphones</span><span>$40–$100</span></li></ul>'
  '<div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:30px"><span style="font-size:28px;font-weight:800;letter-spacing:.08em;color:#56666e">ABOUT</span><span style="font-size:84px;font-weight:800;letter-spacing:-.03em">$610–$790</span></div></div>'
  '<p class="sub" style="font-size:32px;margin-top:40px">Plus two alternatives, the honest trade-offs, and a learning app that suits how you\'ll practice.</p>'
- +foot('5/6',70))
-S['ig-6-cta']=(W,H,
- '<span class="pill">Free · no sign-up</span>'
- '<h1 style="font-size:150px;margin-top:60px">Find<br>your piano<br>in <em>1 minute</em></h1>'
- '<p class="sub" style="font-size:40px;margin-top:40px">Made by Katarina, piano teacher since 2001.</p>'
- '<div style="margin-top:56px"><span class="btn">Link in bio →</span></div>'
- '<p style="font:500 30px M;color:#86c6d6;margin-top:30px">pianoers.com/piano-finder</p>'
- +foot('6/6',210)+keyboard(W,150,2))
-# --- Instagram Story
-S['ig-story']=(1080,1920,
- '<div style="padding-top:110px"><span class="pill">New · free tool</span>'
- '<h1 style="font-size:150px;margin-top:50px">Which<br>piano should<br><em>you</em> buy?</h1>'
- '<p class="sub" style="font-size:44px;margin-top:40px">Answer 6 questions.<br>Get one piano that fits you.</p>'
- '<div style="display:grid;gap:14px;margin-top:60px">'+''.join(f'<div class="qrow" style="font-size:34px;padding:16px 22px"><span class="key" style="width:46px;height:66px;font-size:20px">{"CDEFGA"[i]}</span>{q}</div>' for i,q in enumerate(QS[:3]))+'<div style="font-size:30px;color:#b9cacf;padding-left:8px">+ 3 more</div></div></div>'
- '<div style="position:absolute;left:80px;right:80px;bottom:420px;height:150px;border:3px dashed rgb(255 255 255/.35);border-radius:28px;display:grid;place-items:center;color:rgb(255 255 255/.55);font-size:30px;font-weight:700">Place the link sticker here</div>'
- '<div class="brand" style="bottom:300px">PIANOERS.COM</div>'+keyboard(1080,200,2))
+ +foot(None,70))
+S['piano-finder-x-post']=(1600,900,
+ '<span class="eye"><i></i>New · free tool</span>'
+ '<h1 style="font-size:100px;margin-top:34px">Which piano<br>should <em>you</em><br>buy?</h1>'
+ '<p class="sub" style="font-size:32px;margin-top:24px;width:600px">Answer 6 questions. Get one piano that fits you, from a teacher\'s shortlist.</p>'
+ '<div style="position:absolute;left:80px;bottom:180px;display:flex;gap:28px;align-items:center"><span class="btn" style="font-size:30px;padding:18px 30px">Try the Piano Finder →</span></div>'
+ '<div class="xw" style="position:absolute;right:80px;top:84px;width:680px">'+persona_cards(16)+'</div>'
+ '<div class="brand" style="bottom:110px">PIANOERS.COM</div>'+keyboard(1600,84,4,False))
 exe=glob.glob('/opt/pw-browsers/chromium-*/chrome-linux*/chrome')[0]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path=exe)
