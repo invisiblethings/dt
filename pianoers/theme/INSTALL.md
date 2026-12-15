@@ -178,6 +178,7 @@ Real-visitor numbers (Core Web Vitals) appear in Search Console about four weeks
 
 ## Changelog
 
+- **1.10.4** (15 Dec 2026). Piano Finder result links (`/piano-finder/?pf=...`) now tell search engines `noindex, follow`. The `/piano-finder/` page itself stays indexable.
 - **1.10.3** (15 Dec 2026). Removed the "Holiday piano deals" block from the homepage, along with its setting (Show seasonal banner) and styles. The Holiday Piano Deals article itself is unchanged.
 - **1.10.2** (15 Dec 2026). The "Try the Piano Finder" box now shows its button in amber (it showed as plain text). Boxes already in articles update by themselves.
 - **1.10.1** (15 Dec 2026). Fix: browsers that had visited the Piano Finder before kept showing the old finder, because its script address didn't change. The script address now includes a fingerprint of the file (`finder.js?h=...`, added by `build.sh`), so every update reaches every visitor at once.

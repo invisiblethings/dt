@@ -8,6 +8,15 @@ import catalog from './pianos.json';
     if (!root || root.getAttribute('data-ready')) return;
     root.setAttribute('data-ready', '1');
 
+    /* Result links (?pf=...) must never be indexed; the plain /piano-finder/ page stays indexable. */
+    function noindexResults() {
+        if (!/[?&]pf=/.test(location.search)) return;
+        var m = document.querySelector('meta[name="robots"]');
+        if (!m) { m = document.createElement('meta'); m.name = 'robots'; document.head.appendChild(m); }
+        if (!/noindex/.test(m.content)) m.content = 'noindex, follow' + (m.content ? ', ' + m.content : '');
+    }
+    noindexResults();
+
     var PIANOS = catalog.pianos.filter(function (p) { return !p.hidden; });
     var byId = {};
     PIANOS.forEach(function (p) { byId[p.id] = p; });
@@ -483,6 +492,7 @@ import catalog from './pianos.json';
             '</div>';
         root.innerHTML = html;
         try { history.replaceState(null, '', '?pf=' + encode(answers) + location.hash); } catch (e) { /* ignore */ }
+        noindexResults();
         if (fromQuiz) {
             var h = root.querySelector('#pz-pf-best-h');
             root.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
