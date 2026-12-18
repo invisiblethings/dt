@@ -11,7 +11,7 @@ PATHS = [
     ('buy', 'I need a piano',
      'Find the right keyboard or digital piano for your level, space and budget, without paying for features you won’t use.',
      ['best-beginner-pianos', 'best-digital-piano', 'yamaha-p-145-review'],
-     '/piano-finder/', 'Find your piano in 1 minute'),
+     '/best-beginner-pianos/#finder', 'Find your piano in 30 seconds'),
     ('lessons', 'I want lessons',
      'Compare online piano courses and apps side by side, with real prices, free trials and who each one suits.',
      ['best-piano-lessons-online', 'pianoforall-review', 'piano-marvel-review'],
@@ -54,7 +54,7 @@ TOPICS = [
 ]
 
 TOOLS = [
-    ('/piano-finder/', 'Piano finder', 'Answer six questions, get one piano matched to you.', 'M4 7h16M4 12h10M4 17h6'),
+    ('/best-beginner-pianos/#finder', 'Piano finder', 'Answer three questions, get a keyboard that fits.', 'M4 7h16M4 12h10M4 17h6'),
     ('/best-piano-lessons-online/#quiz', 'Course quiz', 'Find the online course that suits how you learn.', 'M9 9a3 3 0 1 1 4 2.8c-.8.4-1 1-1 1.7V15M12 18h.01'),
     ('/teach-yourself-piano/#ty-song-h', 'Play your first song', 'Follow the glowing keys and play Ode to Joy.', 'M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z'),
     ('/teach-yourself-piano/#ty-metro-h', 'Metronome', 'A free click with a tempo ladder and tap tempo.', 'M12 3 6 21h12L12 3zM12 14l5-6'),

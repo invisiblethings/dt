@@ -178,6 +178,7 @@ Real-visitor numbers (Core Web Vitals) appear in Search Console about four weeks
 
 ## Changelog
 
+- **1.11.1** (18 Dec 2026). The header "Find your piano" button, the homepage "Find your piano in 30 seconds" button and the homepage "Piano finder" tool card link to the quiz on Best Beginner Pianos (`/best-beginner-pianos/#finder`) again, as before 1.10.0. The header button follows Settings → Design → Header button URL.
 - **1.11.0** (15 Dec 2026). Free printables: 26 PDFs (treble and bass clef charts and flashcards, grand staff chart, 88-key chart, blank keyboards; adult and kids versions; US Letter and A4) and their preview and Pinterest images are served from `assets/printables/`. New styles for download cards (`.pz-dl`), the license note and the Pinterest image. PDF downloads are sent to Tag Manager as `printable_download` with the file name. Built by `printables/build/` (`make.py`, `images.py`, `pages.py`).
 - **1.10.4** (15 Dec 2026). Piano Finder result links (`/piano-finder/?pf=...`) now tell search engines `noindex, follow`. The `/piano-finder/` page itself stays indexable.
 - **1.10.3** (15 Dec 2026). Removed the "Holiday piano deals" block from the homepage, along with its setting (Show seasonal banner) and styles. The Holiday Piano Deals article itself is unchanged.
