@@ -154,7 +154,7 @@ Free printable piano notes chart with all 88 keys labeled, plus blank piano keyb
 Image: `free-piano-printables-for-teachers.jpg`
 Keywords: free piano printables for teachers · piano teaching resources · music theory worksheets · grand staff chart
 
-Free piano printables for teachers: note charts, flashcards, a grand staff chart and blank keyboard templates for your studio 🎹
+Free piano printables for teachers: note charts, flashcards, a grand staff chart and blank keyboard templates 🎹
 
 Print as many copies of these piano teaching resources as your students need, for lessons, homework or group classes.
 
