@@ -1,6 +1,6 @@
 # Pianoers.com
 
-> Pianoers.com helps adults and parents start playing the piano: which digital piano or keyboard to buy, which online course or app to learn with, and how to practise and look after a piano. It is written by piano teachers Katarina (teaching since 2001, B.A. in Music) and Richard J. Abraham (pianist and teacher).
+> Pianoers.com helps adults and parents start playing the piano: which digital piano or keyboard to buy, which online course or app to learn with, how to read music (with free printables), and how to practise and look after a piano. It is written by piano teachers Katarina (teaching since 2001, B.A. in Music) and Richard J. Abraham (pianist and teacher).
 
 Prices are in US dollars and each guide says when they were last checked. Product picks follow the published test method on the How we test page. Some links are affiliate links (Amazon, ClickBank and course providers); they don't decide what is recommended, and each page says so.
 
@@ -59,8 +59,16 @@ Prices are in US dollars and each guide says when they were last checked. Produc
 
 - [Lang Lang: The Biography](https://pianoers.com/lang-lang-the-biography/): The life and career of Lang Lang, from child prodigy to international concert pianist.
 
+## Free printables
+
+- [Free Piano Printables: Note Charts, Flashcards and Keyboards](https://pianoers.com/free-piano-printables/): Every free printable PDF in one place: treble and bass clef charts, note flashcards, an 88-key notes chart, a grand staff chart and blank keyboards, in adult and kids versions, US Letter and A4, no sign-up.
+- [Treble Clef Notes: Free Chart, Flashcards and Easy Tricks](https://pianoers.com/treble-clef-notes/): The treble clef lines are E G B D F and the spaces spell FACE, with landmark notes, every note from Middle C to High C, mnemonics, a printable chart and flashcards.
+- [Bass Clef Notes: Free Chart, Flashcards and Easy Tricks](https://pianoers.com/bass-clef-notes/): The bass clef lines are G B D F A and the spaces are A C E G, with landmark notes, mnemonics, a printable chart and flashcards.
+- [Piano Notes Chart: All 88 Keys Labeled (Free Printable)](https://pianoers.com/piano-notes-chart/): All 88 piano keys labeled, where middle C (C4) is, how to find any note from the black-key groups, sharps and flats, and a grand staff chart.
+
 ## Free tools
 
+- [Piano Finder: Which Digital Piano Should You Buy?](https://pianoers.com/piano-finder/): A six-question quiz by a piano teacher that matches you with one digital piano, two alternatives and the full setup cost. Free, no sign-up.
 - [Hover Chords: Free Piano Chord Finder for Chrome](https://pianoers.com/hover-chords/): A free Chrome extension that shows any chord on a piano keyboard when you hover over it on a chord sheet, plays it, and transposes the song.
 
 ## About
