@@ -1,0 +1,9 @@
+Create as: PAGE (not a post)
+Title: Free Beginner Piano Book (PDF)
+URL slug: free-beginner-piano-book        <- must be exactly this, or the special design won't load
+Excerpt: Learn to find the keys, read music and play 20 pieces, one page at a time. For children and adults.
+Meta title: Free Beginner Piano Book PDF: 52 Pages, 20 Easy Pieces
+Meta description: Download a free beginner piano book for kids and adults: 52 pages on finger numbers, reading music and scales, with 20 pieces to play. No sign-up.
+Feature image: feature-free-beginner-piano-book.jpg (also for the Facebook and X cards)
+Feature image alt text: Free Beginner Piano Book PDF from Pianoers.com, with the cover and a page of sheet music
+Author: the person who should be shown as responsible for the page

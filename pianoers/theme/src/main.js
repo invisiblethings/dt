@@ -11,12 +11,12 @@
     var cfg = window.PZ || {};
     var content = document.querySelector('.pz-content');
 
-    /* Printables: count PDF downloads in Tag Manager. */
+    /* Printables and the piano book: count PDF downloads in Tag Manager. */
     document.addEventListener('click', function (e) {
-        var a = e.target.closest && e.target.closest('a[href*="/assets/printables/pdf/"]');
+        var a = e.target.closest && e.target.closest('a[href*="/assets/printables/pdf/"], a[href*="/content/media/"][href*=".pdf"]');
         if (!a) return;
         try {
-            (window.dataLayer = window.dataLayer || []).push({ event: 'printable_download', file: a.getAttribute('href').split('/').pop().split('?')[0] });
+            (window.dataLayer = window.dataLayer || []).push({ event: 'printable_download', file: a.getAttribute('href').split('/').pop().split(/[?#]/)[0] });
         } catch (err) { /* ignore */ }
     });
 
@@ -494,8 +494,8 @@
         if (audioCtx.state === 'suspended') audioCtx.resume();
         return audioCtx;
     }
-    function playNote(midi, velocity, delay) {
-        if (!soundOn()) return;
+    function playNote(midi, velocity, delay, force) {
+        if (!force && !soundOn()) return;
         var c = ctx();
         if (!c) return;
         var f = 440 * Math.pow(2, (midi - 69) / 12);
@@ -521,6 +521,34 @@
         });
         lp.connect(out); out.connect(c.destination);
     }
+    /* Playable pictures (piano book page). data-tune="midi,beats,x%,y%;..." The button always sounds: it does nothing else. */
+    (function () {
+        var stopCurrent = null;
+        document.querySelectorAll('.pz-tune[data-tune]').forEach(function (fig) {
+            var pic = fig.querySelector('.pz-tune-pic'), cap = fig.querySelector('figcaption');
+            if (!pic || !cap || !(window.AudioContext || window.webkitAudioContext)) return;
+            var notes = fig.getAttribute('data-tune').split(';').map(function (n) { return n.split(',').map(Number); });
+            var name = cap.textContent.trim(), timer = null;
+            var dot = document.createElement('span'); dot.className = 'pz-tune-dot'; dot.setAttribute('aria-hidden', 'true'); pic.appendChild(dot);
+            var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'pz-tune-play'; cap.appendChild(btn);
+            function label(on) { btn.textContent = on ? 'Stop' : 'Play'; btn.setAttribute('aria-label', (on ? 'Stop ' : 'Play ') + name); }
+            function stop() { clearTimeout(timer); timer = null; dot.classList.remove('on'); label(false); stopCurrent = null; }
+            function step(i) {
+                if (i >= notes.length) { stop(); return; }
+                var n = notes[i];
+                playNote(n[0], 0.9, 0, true);
+                dot.classList.remove('on'); dot.style.left = n[2] + '%'; dot.style.top = n[3] + '%';
+                void dot.offsetWidth; dot.classList.add('on');
+                timer = setTimeout(function () { step(i + 1); }, n[1] * 460);
+            }
+            label(false);
+            btn.addEventListener('click', function () {
+                if (timer) { stop(); return; }
+                if (stopCurrent) stopCurrent();
+                stopCurrent = stop; label(true); step(0);
+            });
+        });
+    })();
     function playChord(notes) { notes.forEach(function (n, i) { playNote(n, 0.6, i * 0.07); }); }
     function setSound(on) {
         localSet('pz-sound', on ? 'on' : 'off');

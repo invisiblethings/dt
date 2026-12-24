@@ -1,0 +1,20 @@
+{{!< default}}
+{{#post}}
+    <article class="pz-article pz-page pz-bk {{post_class}}">
+        <section class="pz-bk-stage">
+            <div class="pz-wrap pz-bk-hero">
+                <div class="pz-bk-copy">
+                    <h1 class="pz-bk-title">{{title}}</h1>
+                    <p class="pz-bk-dek">{{#if custom_excerpt}}{{custom_excerpt}}{{else}}Learn to find the keys, read music and play 20 pieces, one page at a time. For children and adults.{{/if}}</p>
+                    <p class="pz-bk-get"><a class="pz-btn pz-btn-buy" href="/content/media/free-beginner-piano-book-pianoers.pdf" target="_blank" rel="noopener">Get the free PDF</a><span>52 pages, 2.5 MB. No email needed.</span></p>
+                </div>
+                <a class="pz-bk-book" href="/content/media/free-beginner-piano-book-pianoers.pdf" target="_blank" rel="noopener"><img src="{{asset "book/cover.webp"}}" alt="Cover of the Pianoers.com Beginner Piano Book: birds on a music staff above a piano keyboard at sunset" width="1000" height="1415" fetchpriority="high" decoding="async"></a>
+            </div>
+        </section>
+        <div class="pz-wrap pz-narrow">
+            <div class="gh-content pz-content">
+                {{content}}
+            </div>
+        </div>
+    </article>
+{{/post}}
