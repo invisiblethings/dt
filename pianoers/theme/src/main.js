@@ -1364,9 +1364,14 @@
             a.setAttribute('data-yt', id);
             a.target = '_blank'; a.rel = 'noopener';
             var img = document.createElement('img');
-            img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
+            img.loading = 'lazy';
+            var small = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
+            function fallback() { if (img.src !== small) img.src = small; }
+            img.onerror = fallback;
+            img.onload = function () { if (img.naturalWidth < 200) fallback(); };   /* YouTube sends a tiny gray image when there is no large one */
+            img.src = 'https://i.ytimg.com/vi/' + id + '/maxresdefault.jpg';
             img.alt = 'Video: ' + (title || 'YouTube video');
-            img.width = 480; img.height = 360; img.loading = 'lazy'; img.decoding = 'async';
+            img.width = 1280; img.height = 720; img.decoding = 'async';
             var play = document.createElement('span'); play.className = 'pz-yt-play'; play.setAttribute('aria-hidden', 'true');
             var label = document.createElement('span'); label.className = 'pz-visually-hidden'; label.textContent = 'Play video: ' + (title || 'YouTube video') + ' (YouTube)';
             a.appendChild(img); a.appendChild(play); a.appendChild(label);
@@ -1387,6 +1392,55 @@
             var f = player(a.getAttribute('data-yt'), img ? img.alt.replace(/^Video: /, '') : '');
             a.parentNode.replaceChild(f, a);
             f.focus();
+        });
+
+        /* Video card with chapters. Without JavaScript every part is a plain link to YouTube. */
+        document.querySelectorAll('.pz-vid[data-video]').forEach(function (card) {
+            var id = card.getAttribute('data-video'), cover = card.querySelector('.pz-vid-cover');
+            var links = Array.prototype.slice.call(card.querySelectorAll('.pz-vid-ch a[data-t]'));
+            if (!cover || !/^[\w-]{11}$/.test(id)) return;
+            var frame = null, times = links.map(function (l) { return +l.getAttribute('data-t'); }), current = -1;
+            function mark(t) {
+                var n = -1;
+                times.forEach(function (x, i) { if (t >= x) n = i; });
+                if (n === current) return;
+                current = n;
+                links.forEach(function (l, i) { if (i === n) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current'); });
+                var l = links[n], box = l && l.closest('.pz-vid-ch');
+                if (box && box.scrollWidth > box.clientWidth) box.scrollTo({ left: l.offsetLeft - 16, behavior: reduceMotion ? 'auto' : 'smooth' });
+            }
+            function send(msg) { if (frame.contentWindow) frame.contentWindow.postMessage(JSON.stringify(msg), 'https://www.youtube.com'); }
+            function play(t) {
+                if (frame) {
+                    send({ event: 'command', func: 'seekTo', args: [t, true] });
+                    send({ event: 'command', func: 'playVideo', args: [] });
+                } else {
+                    frame = player(id, card.getAttribute('data-title'));
+                    frame.src += '&enablejsapi=1&origin=' + encodeURIComponent(location.origin) + (t ? '&start=' + t : '');
+                    frame.addEventListener('load', function () { send({ event: 'listening', id: id }); });
+                    cover.parentNode.replaceChild(frame, cover);
+                    frame.focus();
+                }
+                mark(t);
+            }
+            window.addEventListener('message', function (e) {
+                if (!frame || e.source !== frame.contentWindow || e.origin !== 'https://www.youtube.com') return;
+                try {
+                    var d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data;
+                    if (d && d.info && d.info.currentTime > 0) mark(d.info.currentTime);
+                } catch (err) { /* not a player message */ }
+            });
+            card.addEventListener('click', function (e) {
+                var a = e.target.closest('a');
+                if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+                if (a !== cover && links.indexOf(a) < 0) return;
+                e.preventDefault();
+                if (a !== cover) {
+                    var r = card.getBoundingClientRect();
+                    if (r.top < 0) card.scrollIntoView({ block: 'start', behavior: reduceMotion ? 'auto' : 'smooth' });
+                }
+                play(a === cover ? 0 : +a.getAttribute('data-t'));
+            });
         });
     })();
 
